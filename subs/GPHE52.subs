@@ -1,0 +1,843 @@
+RASUBS 1
+# Pitfall: The Lost Expedition (USA), GameCube GPHE52
+id GPHE52
+core dolphin-emu|Dolphin
+signature 3100 3c20804d6021eec03c40804e60422d603da0804d61ad2d60480001e948000219
+table 447680 244 64
+active 14 2 1
+key 126 32
+progress 118 122
+endian be
+cue 001f039f0a3afa3807d0fd5e0d5ff9a0038603790bf5fa41092efe260da5fa04 64487 0 64487	Гарри Питфолл, ты победил!
+cue 0021fe660c44fa580a72fb4b0e7ff9240470ff860d49f9f809b3fdc30ddffa06 13683 0 13683	Что ты делаешь?
+cue 002c002d0730fc1d03cfffdf0b5dfa92029cfe16085efd4b051301020a44fd06 9680 0 9680	Ух!
+cue 0035fff40950fa6d057bfec30cbdfa640482fc4e0c7bf98f0503020c0dbefa09 40314 0 40314	Сдавайся сейчас, и я покончу с тобой быстро.
+cue 003600610bd5f9e20705fd000d6bf9ce035301790db6f8c40827feb40ee1f8cd 25966 0 25966	Пошли, пошли!
+cue 003e00dc0b1efa3505eefed90b7cfb5102c902ae0d69f8aa073cffaa0de4f98f 62318 0 62318	О!
+cue 005800250961fae3040201cc0becfb7004e3fcae0ba3facf073ffffe0e0df9bb 27104 0 27104	Мне не добраться!
+cue 0058fe4a0b30fa37077afc700d56f9bd028d01e60d42f91207edfed10cc2faeb 11452 0 11452	Проснись!
+cue 005a00cd08c1fb3a0690feb40cf8f9ed034402b40c62f955079bff940d73fa17 16730 0 16730	О да!
+cue 005dfec009e6fa0d0585fad30ceff9000364fdb80ac5fb2905f0feca0d52f96f 4871 0 4871	Ха!
+cue 006b008b0996fb69067afdc30a2bfcee03b4ffe20c4bfa18060c00d00ceafad2 8110 0 8110	А?
+cue 007603410a1dfb0706bcff550dc4f91e034202f80c0ffa4605b301f80e19f97c 18006 0 18006	Плот!
+cue 007603950b9bfbae079bff1f0e9ff911039e038e0c13fbb708f2fec60e6bf980 45575 0 45575	Ом-м…
+cue 009cfef409cafa6004f200d70ba9fb7603fcfec00c1cfa1a0898fe270ce9fac8 22824 0 22824	Он попался!
+cue 00bd01f70a0ffad7049602590e93f8e405ecfd9d0c5dfad8084cff340f1ff8bd 65850 0 65850	Уга-буга-буга-буга!
+cue 00c202e909d5f9ef05f8ff890c0bfaa9039d004e0ae5fa9206dc00480dc2f9d2 21652 0 21652	Давай же!
+cue 00c6feb60caff9380a43fac90be7fba3050901780d62f99c0999fd8a0e98f938 21255 0 21255	Что ты тут делаешь?
+cue 00c9fd1e088dfe0e033a020b0c5dfb19046cfe11089bff1e0544020f0e67f973 15471 0 15471	Не знаю, Никки.
+cue 00cffe1109a8fab30622fd380ca1fa68038afe160946fda605dffff90c89fb38 22342 0 22342	Спасибо! Спасибо!
+cue 00f3015b07b3fd2e030803f60db9f96404d9ffe60939fdef05ae020d0d2afa97 78636 0 78636	Вот чёрт!
+cue 00f9ff970b4cf91e0632ff540ac8fb8502f902430d13f8a4066100ee0ac2fcaf 11683 0 11683	Ба!
+cue 0103fd9303e9025406cafb320c65fa6c0467fb71075e002308c8fbd10d44fa7b 32761 0 32761	Никки, я так за тебя волновался!
+cue 011900db0977fb63035403850cbefa65060cfded0bd4fa300737003d0e08f99c 47275 0 47275	Ого!
+cue 011aff890b05fb8f092cfabb0d9cf9920540fd9209f4fd870772fefe0d3efa95 10005 0 10005	Идёшь?
+cue 012402d40ba8f96f07c5fdfd0da1f9b2044202900ca7fa020987fdef0e03f9bc 18323 0 18323	Что тут у нас?
+cue 012701bd0909fbb2048402030ddaf93904f2fee70b2cfb5c071300650d8afa37 78076 0 78076	Чёрт... ну... я...
+cue 013efee2096efa720570ff490c5cfac9047afdd80cc9f90404fa020d0c52fb7b 15167 0 15167	Ты пришёл.
+cue 015fff9f0947fad60529002b0c21faea057efcfc0b37facf0768ff740e2ef96f 56586 0 56586	Помогите! Кто-нибудь меня слышит?
+cue 0165fda90ba1fb130932fb080e2df94205a3fbdd0b02fc9b07dbfeb50e8ff951 21723 0 21723	Вот уж не ожидала встретить тебя здесь.
+cue 016601a50c00fa5c08c5fd6f0ebdf8ef054c01fd0d5bf9fe0a25fd980f0bf8dd 8696 0 8696	Нет.
+cue 0166fdd909c1fb590577ffcd0c2bfb0004dbfbbd09f0fce20738ffc70d75fa3c 14491 0 14491	Никки!
+cue 016a04a10b9cf99b0766fecf0dcbf9a1042a030b0c3cfab10914fe890e5af976 22759 0 22759	А это что такое?
+cue 016f0076090cfb6903c603090cd8faa90574febc0a0efcd70731005b0ef1f8e6 57253 0 57253	[Распевая] Убью, убью, убью, убью…
+cue 016fff120a31fb38053400550e57f91906f5fadf0b27fc0706be007b0da9fa2d 33342 0 33342	Прыг, прыг, прыг, прыг, прыг, прыг!
+cue 017303230d4df9030ab9fab60d81f9f10828fee00e69f8b00b47fb470d9ffa3c 7808 0 7808	А?
+cue 017fff110854fe6406a2fbfe0cd1faa1045affad08b4ff0a0731fdb30ed4f90e 5813 0 5813	Хм.
+cue 018000660a3dfa9003fb02f30e05f945057afefd0b8dfb4806f300b20e50f97d 29949 0 29949	Могу, но не буду.
+cue 0181fced0ba6fa350742fdac0dfff92f0389ff360b89fb77083dfe8a0e65f948 2879 0 2879	А?
+cue 0185016e091efb0b050b013b0a63fc3e04fefea80c2df94a068300da0caafaeb 17195 0 17195	А? Ух!
+cue 0187013a0963fafd0383033c0c57fae8058cfebc0a3bfc1506c100b70de6f9db 59470 0 59470	Ой, ой, ой, ой… Ух!
+cue 0189fea009eaface06eefe1d0c4afa730452ff2e0be3fa01075fff870c9bfade 61574 0 61574	Да! Ха-ха! О да!
+cue 018bff9e0b2ef99f0711fd070cb2f9da0483fec00cd3f8fa0842fdda0de8f995 26144 0 26144	А-а! Ой!
+cue 01aa01470c5bf977077efe190e45f926035103680d52f997087eff120e88f949 26975 0 26975	Я думал, они тебя как бога почитают.
+cue 01b802960c5ffa0607a7ff430dd6f9b403cf03220e2ff8cc0561027c0e17f9ca 27950 0 27950	Э-э… нет.
+cue 01bf02f30a63fb95071fff0a0dfff935044d02a30b1afc0e0828ff2d0d7cfa3d 11995 0 11995	О!
+cue 01c702c50d1df9810889fda40e5cf94404e8010b0e79f8a80952fe4b0f5df87e 9605 0 9605	Зачем?
+cue 01ca014c0ab7fafe053201900c8cfac00472005a0d94f8f30651015a0dc3fa0e 28014 0 28014	Не-а, не выйдет.
+cue 01e3009e0bd7f9fa079efe570d21fa800851fac70c49fad50844ff280ee3f8fa 18185 0 18185	Как ты сюда попала?
+cue 01ee045f0cdef95d08fffcc50dd9f974054d01c60ddbf9000af8fc360e60f938 12187 0 12187	Эй!
+cue 01f2028e09fafb3105b401360de5f97d043201870c2cfaad08d8feae0ddef9f4 22255 0 22255	Вход запрещён!
+cue 0209fd300ac3f9fa04f2ff590d5af92a04d9fca60c88f9370823fe520d40fa0b 21176 0 21176	Да!
+cue 0213016c08fcfdce059300fd0d1ffa21031f032b0a39fd4e060201910e6df940 7293 0 7293	А?
+cue 0220004009f1fae30758fcd60dccf92104b2ff5c0aa5fc2406d400270c81fb13 33252 0 33252	О да!
+cue 0236fdf608abfb9e0546ff6f09e2fcc104bffdd50b04fa890745fecc0da7f9f2 15165 0 15165	Фух!
+cue 0247001809e8fb50041b02420b0dfbfa06b6fcdb0ce6f95c070c00590c08fbac 27752 0 27752	Ух, что?
+cue 024a01e50aa1fb9006bb001f0d02fa7f04f400aa0bf0fb060845ff4b0d1afabd 5679 0 5679	А?
+cue 024cff860a59facb0755feae0dbbf97b046601340cb0f9c308d7fe750eeef8c3 34867 0 34867	Ты что? Пусти!
+cue 024e01d70ac5fa2f060cfff00c54fa8407adfc040d46f8e307fcff2a0c2afb7d 20516 0 20516	Кто это…
+cue 025201850aa0fc7e083efea30df8f9c6074efdb00b2efc8d0790000f0f7df86c 26302 0 26302	Нам нужно…
+cue 0255fee30b54fadd05b3fffd0e11f9620663fd050bacfba0080eff320ea7f93e 9525 0 9525	План?
+cue 025ffd6d048702710819fb400c70fabb057afd1708e0fea909edfb850de1f9ee 23247 0 23247	Ты поможешь?
+cue 026602be0d36f9000af9fb4a0ea6f8ba06b600740e3af8a50c1ffb0f0db5fa1c 11466 0 11466	Не-а!
+cue 026900ec0a91fbdb075efed50d89f9c5044f02470ba8fb7d0861ff1a0e44f98e 12143 0 12143	О-о!
+cue 0279fd9f0e76f8d90c4afad50f5ef85c0890fead0ebbf8d50ca2fafb0eecf8fd 9638 0 9638	Ого!
+cue 0289faa9096dfcc405d1fda60c3dfafc05c2fb5d084eff1606c1fea40e91f93e 40108 0 40108	Прыг, прыг, прыг, прыг, прыг!
+cue 0291fee50af9fb52090ffaa00df9f95905e7fbe7086dff0306dcfed60ea8f92a 32909 0 32909	Справочник героя?
+cue 0292ff630b10fa6c0659004f0e53f8e1038c02e20caafa01084bff310cccfae4 12805 0 12805	Да.
+cue 029efb900982fbae045effa70c6cfa65061dfb260907fe100675ffb60d1dfa90 34390 0 34390	Ох, ненавижу тебя.
+cue 02a503ea0a9ffaf208c4fdc70e80f91605e201240c70face0986fe230f34f8b6 15925 0 15925	Прыг, прыг!
+cue 02b7ff940a65fbee057c01790e76f90f04b9006e0bdffba5072500840ed5f914 13848 0 13848	Ты чего?
+cue 02bb02550bc9fa4408defd490eb6f8bb05c401220d07fa040963fe380dd3fa00 48311 0 48311	[Смеётся] Вот это да!
+cue 02c4fd8e0a34fb2304d101700cfbfa6b06ebfd780adcfc270837ff280e51f976 10556 0 10556	Николь!
+cue 02d3fe710becf9450984fb960d36f9ff05c9ffac0ce5f97208effe210dc7f9ef 37373 0 37373	Не-а, никуда ты не пойдёшь.
+cue 02e401bc0a1afa6f052b01bb0c3afa9c05cfff7d0ce5f91f07feff790c06fb7d 13056 0 13056	Да!
+cue 02f700400b14fa21069afe460d90f980079dfb120d19f92207d4fead0de5f9b8 13684 0 13684	Помогите!
+cue 030201c70a35fb630816fdf40d73f97e056101230b4bfb770879fefb0c7cfb14 16662 0 16662	А-а-а!
+cue 030300370b94fa17083cfcf50d9ef9c5057000a20e0bf8d20981fd870e02f9da 8869 0 8869	Тише!
+cue 030bfc600d21f8e10b2bf9f80cbbfa99070dfc5c0dadf9240aa8fbbb0ee3f8c6 16832 0 16832	Бей его!
+cue 0311fd970aa9fa7f0850fc720da3f8e905b0fe4f0b7bfb05088afddf0d86f9bf 8665 0 8665	Ой!
+cue 032200300d1ff98d0940fd3a0ecef89305cc00e60cf7fa50095afe370ea2f926 26471 0 26471	Эй, эй, эй!
+cue 032301140b93f9f708b5fda00dbdf9790762fd4f0dbff8dc081fff3b0d6bfa46 11415 0 11415	Я помогу.
+cue 0329014d0b81fb9a0a54fba40db9f9e908c9fb3b0ac8fcf207f1ff340e94f955 15781 0 15781	Угу.
+cue 0340fecf0acffaf40765feb70e1bf8ca0610fe670cdef9a90833ff010d5bfa25 20288 0 20288	Ну да!
+cue 0367fd360b9df98007e0fd440cfbf98d060ffc810d88f8780843fe930cd4fa83 18524 0 18524	Да!
+cue 0377fecd0a72fb880797fe9c0d86f9ce047101e80adbfc4a07e8ff9f0dd3fa03 25238 0 25238	Да!
+cue 037bffe609dafb980778ff320d47fa2604eb00960b62fb920848ff400e6af96a 8200 0 8200	А?
+cue 037cfc530926fcb1041501450d65f9e80627fc9809d5fd9b05df01400e6ef95a 38636 0 38636	Прыг, прыг, прыг!
+cue 037cfdc80a5dfa25033e03410d20f91d06e5fd200ba5fa0e06a700bc0d0af9ff 16952 0 16952	Да!
+cue 0380feff0c6df9f0065aff8a0f04f85d0772fc940d7cf9d3086afed60eabf90d 20116 0 20116	Ох!
+cue 0386feaa0a8efa020872fc720bfffa4e0772fba20c4cf96508fffd1b0ad9fc50 17492 0 17492	А-а-а!
+cue 03ac00f30bf8f97d09defb880dbaf9030879faf70d06f9270a6cfc4d0e0af929 16474 0 16474	Огонь!
+cue 03bcfea30a9ff9920888fc0d0bbefab806e0fbf70ce1f8ed083bfdfe0c57fae5 9454 0 9454	Ха!
+cue 03c0fd4809b6fb6a042a024a0cf1fa5806bafd0a0b64fb380771fffb0ca9fb2b 29197 0 29197	Эй, дружище, как ты?
+cue 03c8fff70bebfa04080dfdc40e86f8c9086ffb380da3f93307c3ff5b0eb1f900 10772 0 10772	Ого!
+cue 03cefde00a87f9f606efff280d00f99f0693fdb10c31f9870905fdeb0db2f98c 7946 0 7946	Ух!
+cue 03d3fdc60bbdf9ac0a5bf8e10db6f8f50871fa960c98f9600ac4f9cc0d64f9dc 7178 0 7178	Да!
+cue 03dbfd640b0efa2a067ffe860e0bf89007ccfaef0bbdfacf088cfdcf0e1bf934 8120 0 8120	Ха!
+cue 03e1ff470ab2fa730763fe5e0e8af8ca076cfc2a0d0ef94406ff005e0d89fa2e 12687 0 12687	Нет!
+cue 03eb02600cebf9b30b39fb360eb3f8c508fcfd8d0e20f8fa0b5afc1e0ee5f8da 10208 0 10208	Ого!
+cue 03f000e30d40f8a40b4af95d0acffc0907ddfe4e0dfaf8c60c1ef95b0d60fa2c 3846 0 3846	Ай!
+cue 03f1fc120a2efb770408ffba0e08f95507f7fa5d0a7cfcdd04dc01ed0db3fa25 8928 0 8928	Хорошо.
+cue 03f2fd9f0aabfaa706a6ff0b0a20fcda0750fc180d9cf907083efe6b0aa2fd11 12619 0 12619	Ура!
+cue 03fafdd90b36fa0d0911fabc0de7f908068ffcd20bb0fae10790fe880dbef9d3 12966 0 12966	О!
+cue 03fc00300b9ffa0203e703390e7cf90b0841fc490b4afbd8085cff2c0db8fa28 10862 0 10862	Николь.
+cue 0425fdb10bb8f8e2099df91e09b2fc7906fcfd460c6df94009effa5c0c4efb39 12899 0 12899	Да!
+cue 0428fbc40b0ef9a404dd00370ba6fad8073afb8a0cf0f8eb07d2ff390c73faed 11576 0 11576	Да!
+cue 042e01020b16fa9f042503130d24fa7007e9fd530bd6fb0c089cfeff0d5afa87 10636 0 10636	Николь!
+cue 042f02250d80f9830a06fd1a0f51f86a06f7007d0db0f9e20a96fd330e7af973 29872 0 29872	Прыг, прыг, прыг!
+cue 042ffdcd0cd7f93d0a39f9f40e30f9240706fdd60c30fae4098efcdd0d6dfa59 14208 0 14208	Ух, обезьяна!
+cue 0431fdb709f3fa770718fdf40d22f94e072afc530bc6f9ec0837fe610c3ffaef 9789 0 9789	Ха!
+cue 0441faf00cf1f8df0af5f8e306ffffbb08c9fa400d35f9670c00f9210bdbfbb2 27301 0 27301	Беги!
+cue 044200800b40fb680819fe890e80f92b044702ff0c3cfb650891ff290f4bf8a1 9595 0 9595	Нет.
+cue 044efe770b2ffaa6066dffa30e96f8a4087efbb30c10fb060903fe4c0d96fa1b 10780 0 10780	О!
+cue 0451fe1f0a88f92008c9fb040be4f9b70657fe9d0bbaf91309a9fbfb0c29fa48 13055 0 13055	А-а-а!
+cue 0454ff760c71fa390898fe9b0f0bf8a20a4ffae00d4cfa3407ffffd10f04f8e5 8128 0 8128	Нет.
+cue 0457ff390bbcf8ed09b1fa810cb2f9cc06c3ff160d13f8bb0a14fc100c35fb07 26964 0 26964	А-а-а!
+cue 045800f00c67f99209cbfbcd0e78f8ee057800e40dc6f8ff07acffea0e92f938 5516 0 5516	Почему?
+cue 0465fb8b02f801c40865fa520894fd790655fb9204ad02770a0bfa5409c2fd97 12951 0 12951	Да!
+cue 046afce20b06fa8606a0feac0de9f8e90851faf20d26f9220815fef00cd3faa8 14720 0 14720	Йа!
+cue 0470ffb30daef8b50bb2f9c00e5ef91a08fdfd000dd5f92f0bdbfabc0f21f8ae 17830 0 17830	У-ху!
+cue 0484fbcf0a74fa6307cafbac0be6fad40692fbae0a2afbfe07fcfd100d71f9e5 17148 0 17148	А-а!
+cue 048efdb00b7ff95706f3fdd20cf0f98807e0fa4f0d1ff8bf0940fd490d61f9d2 9872 0 9872	Ха!
+cue 0497fac20c02f9f3054fff980e14f99106c2fb470b2bfc640805ff130f0cf8db 22712 0 22712	Не выйдет.
+cue 04c000140c7ef90a0a47fb660caffa4807bdfdd20dc8f87e086ffed40c43fb5e 5909 0 5909	Ха!
+cue 04d3fc750c35f8cb0a4afa010b08fb74082cfce10d28f8cc0af2fa9b0cbffa5a 26076 0 26076	А-а-а!
+cue 04d8fafb09c5fb28046200760916fe09071dfb5e0acbfbba07c0fda60b51fc5d 2057 0 2057	Да!
+cue 050b00310d6cfa240a71fc980f42f8990564021e0db3fa270b4afc830f05f8f1 37577 0 37577	Хм-м…
+cue 050f00530d0af93b0aedfba50dbdf9bb092dfc7a0e17f8e009e3fd970ed8f901 32446 0 32446	Да ладно, не всё же так плохо!
+cue 0518fcf20ae0fadf081bfdee0db0f93407d7fca60c05fa9d08e6fe460c64fb11 16538 0 16538	Ух!
+cue 053cfd8d0cfef8990b24f9c00da6f92d08f9fc300d71f8de0b79faa60e40f922 24037 0 24037	А-а-а!
+cue 055ffdcb0ae1fa2c0533011f0e7af89d0926fb0b0c13fa9f08ecfe580d2ffa65 15971 0 15971	Да!
+cue 056cfcb00bd4fa220759fd8d0c4efb010961f9b20a1dfcf50799fede0d8efa31 45645 0 45645	Ну-ну, только посмотрите, кто тут!
+cue 0571ff680d47f88e0b5cfa8a0dcdf9290854fe540df2f88a0b96fb630e07f974 12746 0 12746	А-а!
+cue 0578fa840b63f96c0718fc6d0da4f8a2080ef91c0c07f9f808fcfcac0b11fc12 9501 0 9501	Пока!
+cue 0596fc5e0b9ff9b0050b01430ba6fb960919fafb0d91f9180844ff0c0df4f9cf 14506 0 14506	О да!
+cue 059dfba70c82f9820a2bf9f10d9af9da073afcf60c04fb060a04fbbe0e95f92f 7113 0 7113	Эй!
+cue 05f2fd350c6df9090a5bface0d7df99e0792fd7f0ceaf97e0982fd310d83fa39 16493 0 16493	На помощь!
+cue 0606fd620998fbbd0974f9f80adafc5f07c7fcba0b52fae80ae8f99c0d35fa87 16614 0 16614	Эй! Эй, ты!
+cue 0629fa1503bd0206082afb030b69fb10088ef8e20786ff6409dcfab90d3afa40 10298 0 10298	Эй!
+cue 062efcc20d57f8f90b01fa6b0db3f9c308effb7c0db0f9420af3fbe30e79f954 13084 0 13084	Врёшь!
+cue 062ffd680c9cf91e0ac9fa830c35faee07fbfdd60d8bf9110a70fc3e0e04f993 18267 0 18267	Приятного аппетита!
+cue 0651fd680e25f85d0c77f9da0eb6f89a0944fcc80eaaf85a0cc6fa570ecaf8da 41400 0 41400	У-ху!
+cue 0653fc470dc6f8f60cf3f8b30ee9f8860b3dfa5a0e2af9010db7f8680e68f955 22848 0 22848	Эй!
+cue 067cfb730bb2fa3c07e2fdb20c3afb2608bffb3c0db5f9150892fe750e64f962 12205 0 12205	Выкладывай.
+cue 0689facb0905fd230a83f9bb0d26f9d306fffd850ab6fc370c2bf9560cd7fad7 25855 0 25855	Ха, ты выжил!
+cue 0703fcfd0c1cfacd0c24f9380c0ffb8a093ffd130e4ff8e30d0cf9500e55f97e 5919 0 5919	Валяй.
+cue 072afa560ba7f9510a25f8ee0901fd480866faf30cd6f8df0b0bf9230d19f9dc 19596 0 19596	А-а! А-а!
+cue 0733f9d90941fc100a6ff8a00e11f85a08d2f9e8069b00750c2ff89b0eb8f859 6941 0 6941	Пока!
+cue 0754fa090b93f9920694fdd00be1fb640925f9890af8fb6e09a4faf10da3fa20 11943 0 11943	Эй, ты!
+cue 0755fa8a0bc8faad0946fc4a0df9f9270986fae80ba5fb990992fd1f0e2bf955 9740 0 9740	Ох!
+cue 0758faf60c5cf9290793fe260d57f94809b7fa900da5f886086cfeca0e0af913 18634 0 18634	Йа!
+cue 076dfbe50cb3f8a60b48f88f0d03f9bb09b1fa610ce5f94b0ad6fa6e0d60f9f9 14659 0 14659	А-а-а!
+cue 076dff340ce2fab80b31fc480f87f84706e700b50dadfa2b0a58fd850f55f89c 4358 0 4358	Ох.
+cue 0778fb210d79f9290b71f9500d6bfa5a0935fb9c0a51fce00bf3f9e20f37f8b3 9948 0 9948	Не-а.
+cue 07a7fb2e0d2df9330767ff5a0e24f95e09c6fb9c0e5df8ad0a9efcde0ea5f938 10693 0 10693	Что за сила?
+cue 07d1fb4c0a87fbc90bbdf9040d01fa4b0a63f9e70cf8f9bd0cb3f90d0d6efa43 17781 0 17781	Ура!
+cue 082afc3a0d68f9000bfef9440b71fbc909befc1d0e62f8ab0bbefa600e2bf97e 18061 0 18061	Ох, Господи!
+cue 082cfa440cabf9bd05c801180bd4fba20a3efa8a0e53f8cf0911fe610eaff928 12072 0 12072	Откуда ты знаешь?
+cue 083afc420d15f9dd0aebfbd60f2bf87608a2fda30e58f9000b3efc560f3ff89f 5088 0 5088	Что?
+cue 0855fbdb0ca1fa460ccaf8d50c73fb0f09e9fc580e2ef8f00c94f9cd0ee9f8d2 17196 0 17196	Нет!
+cue 0863fd030e89f8560d0ff9270eebf8860afbfb6d0eebf84f0d00fa180ef3f8be 54656 0 54656	У-ху!
+cue 0885fd490f0df83a0e16f9340f2bf8750c2bfa0f0f41f8360e2cf95f0f38f896 46411 0 46411	У-ху!
+cue 08befbbf0cf0f8f90b41fa4d0d3efa0507b9fe650dbef9030ac0fc0c0d6afa4b 7160 0 7160	Не-а.
+cue 0912f9290c35fa130458023d0c94fafd0981fb5e0e01f917088bff030edef8fe 16651 0 16651	Не получится.
+cue 0918fb9d0d48f96a0b65fb1e0eb2f8ce0858fe150deff94b0bc7fb8e0e61f955 4819 0 4819	О!
+cue 091bfa210dbdf8c20bbbfa4f0de6f9710b87f9810eabf8720b0cfbef0de7f9c9 15178 0 15178	Ой-ой!
+cue 0941fb7f0d0af8d10862fdbd0c0dfaf60b4efa450decf8fc09c2fd4a0cc8fadf 7989 0 7989	Ух!
+cue 094cfa850d80f8d60b7ffa060bbffbaf0a84fa430e7ff8a30a8dfbf40e4ff979 10295 0 10295	Хорош!
+cue 094cfabb0dc7f8fd0cd9f9020ebdf8a10b54f9ef0dc4f9710bbffb0d0e73f946 14428 0 14428	Ого!
+cue 096afb470dacf8da0c0ef9d70ed6f8710c75f8ae0d6df9b60b20fb8e0d94fa25 10285 0 10285	Ого!
+cue 09a2fa0108b2fdde0c32f9620e54f8ef0af7f9ce0bbafba30d74f8be0e10f9be 13958 0 13958	Беги!
+cue 09c3fad30cbffacd09a1fdac0f1ff8b90bebfaba0d04fadb0ad3fcf10f58f89c 16837 0 16837	Хм…
+cue 09d2f96f0b51fa040baaf8ad0c6af9d20ad9f92c0d04f8c20c78f86e0c68fa71 8927 0 8927	А-а-а!
+cue 0a17fb5e0e6bf8ab0cc5f9970df0f9e0083bfeb10efdf8940bd6fbb30f5ef88a 8896 0 8896	Не-а.
+cue 0a31f9660ce2f87c0c0ef91e0d58f8f60ac3f9e10d92f8550b21fad30ca5fa76 13717 0 13717	А-а-а!
+cue 0a56fa0d0d35f98906d2ffed0be1fb810b96fa400ec0f896076500540d8dfa4d 15343 0 15343	Да!
+cue 0a58f98e0e2cf8e90c2bfa3e0c41fb750b44fa530e0ef96d0beefb2a0f04f8dd 17909 0 17909	А что ты предлагаешь?
+cue f51afbb905d4fe57fedb02820b50fafef9d0fdf9069700a9025804000ccbfad1 82904 0 82904	Пуска думает, что это Сент-Клер. Но его\nнадежды на Сент-Клера напрасны.
+cue f53dfba1015a0369fcc2fcc108d6fd07f90efcbe04e8024d012ffba30b95fc1f 78656 0 78656	Может, ты уже сделал выбор. Ты прислушался к\nголосу судьбы.
+cue f556fb3207b9fbf6fd1501f90c38fa4ef9e4fcfd095cfc9802b403b00b55fc43 25715 0 25715	Спасибо! Спасибо!
+cue f57afb3a0667fc19fef704770b86fb63fb4afc3707d7fe250304036d0dd8f9e4 47343 0 47343	Этот ягуар проклят. Не слушай его.
+cue f5c7fbcd06f5fc13ff95ffff0b4efb5ffaadfc160713ffe0026f03be0d74fa47 224612 0 115750	Он воровал еду у жителей деревни. Не внимал\nни просьбам, ни предупреждениям. Тогда я
+cue f5c7fbcd06f5fc13ff95ffff0b4efb5ffaadfc160713ffe0026f03be0d74fa47 224612 115750 224612	прокляла его, наделив даром речи. Теперь он\nчужой и среди людей, и среди своих.
+cue f5d7fb6a05dffcb8ff1901d20c13fa56fad1fc18070dffe802ca03000da4fa03 254188 0 110197	Динамит! Да! Наконец-то я смогу взорвать все\nстены, которые мне попадались.
+cue f5d7fb6a05dffcb8ff1901d20c13fa56fad1fc18070dffe802ca03000da4fa03 254188 110197 168968	Начну с той самой, возле места крушения.
+cue f5d7fb6a05dffcb8ff1901d20c13fa56fad1fc18070dffe802ca03000da4fa03 254188 168968 254188	Я думал, что всё наконец идёт как надо. Как\nже я ошибался.
+cue f5e4fae206c7fcd2fe4000830c32fa83f8d6fb47069c007f021c00bd0e1af993 41144 0 41144	И что, теперь я скорпион?
+cue f678fc350721fc3d007902c30b9ffb56fbeffdc6099efc3c040102db0cbafb09 96809 0 91308	Тот, кто найдёт реликвии. Им понадобилось\nпятьсот лет в этих храмах, чтобы накопить
+cue f678fc350721fc3d007902c30b9ffb56fbeffdc6099efc3c040102db0cbafb09 96809 91308 96809	силу.
+cue f67bfc300788fc23009c00690cc3f9e2fcc6ff9d081bfefb03c901bc0dcff9f6 32900 0 32900	У того, кого звали Маккалистером.
+cue f688fcea0667fcf1fe3f028a0b7dfb03f9edfc34073affc102bc03470dd3f9df 166549 0 149379	Тут что-то о том, что храмы охраняют духи\nзверей и крадут людские души. Обычное древнее
+cue f688fcea0667fcf1fe3f028a0b7dfb03f9edfc34073affc102bc03470dd3f9df 166549 149379 166549	проклятие.
+cue f696fd2a06c3fc63ff07ffc20b6afb1dfaaffc75062e00d8022502790c9cfb23 217181 0 118344	Силу открыть врата Эльдорадо и пробудить Храм\nвремени внутри. Вернуть меня в город, каким я
+cue f696fd2a06c3fc63ff07ffc20b6afb1dfaaffc75062e00d8022502790c9cfb23 217181 118344 217181	оставила его пятьсот лет назад. И спасти мой\nнарод от испанских захватчиков.
+cue f698fd40050bfdd1ff9a053f0bbbfab5fb4dff9d079eff3f031d03ff0ce7fae3 77972 0 77972	Они найдут лишь руины города, который\nсуществовал за тысячу лет до них.
+cue f69bfcf00597fc95fee603340b59fb45fafbfc7607b2fe7802b103ee0da7fa12 64778 0 64778	Недостающая реликвия у Пуски. Помоги мне её\nдобыть!
+cue f6a7fbe50584fce5ff9304aa0c74fa66fcfffea30821fe89034303c80d9afa25 137994 0 124194	Он знает эти земли и их историю. Хочет помочь\nмне найти отца. Мы думаем, в этом храме есть
+cue f6a7fbe50584fce5ff9304aa0c74fa66fcfffea30821fe89034303c80d9afa25 137994 124194 137994	подсказки.
+cue f6cbfc1b05a6fd7a006e02360bf0faa6fc1bfd2406a800aa02ba04220c75fb43 56890 0 56890	Встретимся у ворот Эльдорадо. Береги себя.
+cue f703fc17065dff2afefc00ed0c95fa29fad9fcfe0886fedb026e03320cfafac7 37193 0 37193	Надо раздобыть тротил.
+cue f705fc4d0649fd3aff51037d0caafa25fc13fa98080eff19030803d30dfff9b4 72592 0 72592	Собиралась, но решила сперва осмотреть\nместные достопримечательности.
+cue f712fbc8014702c9fc80fc560a5afacff966fb7f04ab028800d2fd040cacfae3 29752 0 29752	Дурацкое посвящение!
+cue f71dfb460710fc79fea9006b0c7dfa4dfba9fb230758ffc4023b03170de3f9e1 197855 0 89206	Разгромив заставу мятежников, я нашёл\nпротивогаз, украденный с обломков нашего
+cue f71dfb460710fc79fea9006b0c7dfa4dfba9fb230758ffc4023b03170de3f9e1 197855 89206 99499	самолёта.
+cue f71dfb460710fc79fea9006b0c7dfa4dfba9fb230758ffc4023b03170de3f9e1 197855 99499 192136	С ним я мог пройти мимо облаков вони на\nсевере джунглей и, возможно, добраться до
+cue f71dfb460710fc79fea9006b0c7dfa4dfba9fb230758ffc4023b03170de3f9e1 197855 192136 197855	гор.
+cue f71dfbdc0925fbcffdc801cb0c1afac2fa32fbe50821ff02020f023b0d4dfa7c 24233 0 24233	Большое спасибо!
+cue f721fbee05acfe31fe76fea00a5afba4f9e0fb47062b00b0023d012d0cd6fac8 29551 0 29551	Фу, что так воняет?
+cue f722fbf703100116fc59fe1e0b38fb58f951fadb06f2002ffff4fce30d21fa8b 42566 0 42566	Чтобы пройти, нужен какой-нибудь щит.
+cue f724fc7007e7fc4ffebb01fb0c6cfa39fa53fc5408a4fe5c030f03400c84fb29 36630 0 36630	Надо найти тротил!
+cue f727fbeb0334000afbf6fdd60962fb94f91afa6f058d00a3ffa4ffb30b03fc5f 38173 0 38173	Эх, почти!
+cue f747fde20714fbf7fe7e02800bbcfaebfb51fe0f080afe60020003950dbdf9f9 31806 0 31806	Я просто хотела бабочек.
+cue f74dfad00619fdaefde2ffdf0b93fa9efac6fa79058101c601b503300bfdfbae 41400 0 41400	Пуска? От него одни беды.
+cue f754fd6a05aafb3c009801c1093cfd3cfca5ffbe08dcfb62040b02970bf1fb92 55956 0 55956	Прежде чем рассказать, я должна была\nубедиться, что ты тот самый.
+cue f778fc1a0614fc570091ffcb0b7efa69fb7ffd46072fff42031d01e60bf9fb87 93219 0 93219	А вот эти колонны… С такой силой я смогу… О\nда!
+cue f77cfde50701fc50ff0403040c26fa89fbc6fea60784ffbb02aa03850dd3f9ea 69642 0 69642	Эй, тут ещё остались жуткие духи зверей?
+cue f77ffcff03a30121fc67fd000b4afac4f8fefb75054e0208004fffb60ce4fabb 27471 0 27471	Упс! Надо скатиться!
+cue f780fc960472007ffc70fc3e0bacfa78f92bfafb076bffb5005fffb00c09fba6 27990 0 27990	Тут бы тротила.
+cue f788fba0042a0151feaf00120c6cfa68fb71facf06f0006402b2fe330e86f93a 268271 0 82799	Как только я увидел Сент-Клера, стало ясно:\nнеприятности только начинаются.
+cue f788fba0042a0151feaf00120c6cfa68fb71facf06f0006402b2fe330e86f93a 268271 82799 129167	Что ещё хуже, Николь была со мной холодна.
+cue f788fba0042a0151feaf00120c6cfa68fb71facf06f0006402b2fe330e86f93a 268271 129167 224111	Зато с её факелом я смогу сжечь паутину на\nзападе, продолжить спасательную операцию и,
+cue f788fba0042a0151feaf00120c6cfa68fb71facf06f0006402b2fe330e86f93a 268271 224111 268271	возможно, узнать, что задумал Сент-Клер.
+cue f789fcf005f9fce1ff4c02910d73f98efb9efdb50828ff1e025904780e66f94a 54645 0 54645	Всегда мечтал получить на день рождения\nпротивогаз!
+cue f78bfbcd0742fbe8fe9400230c17faacfb2afaf2065400b1029bffdf0db8fa02 220024 0 90879	Победа над духом обезьяны открыла дверь прямо\nна территорию местных жителей.
+cue f78bfbcd0742fbe8fe9400230c17faacfb2afaf2065400b1029bffdf0db8fa02 220024 90879 182954	Я решил, что для дальнейшего продвижения\nпридётся как-то договориться с ними.
+cue f78bfbcd0742fbe8fe9400230c17faacfb2afaf2065400b1029bffdf0db8fa02 220024 182954 220024	И отправился искать их деревню.
+cue f78ffbbc03a10179fd50fef50b53fa9afa70fb410712fff700f8fd460c03fbb2 28877 0 28877	Тротил бы сюда!
+cue f791fbdf048d015ffe8401cb0b22fba2f9f2fb3704fa02ac019e02b00dfaf9b8 62878 0 62878	Хм… Вода подозрительная. Это что, угри?
+cue f793fbe106fffca600f301080d22f9c6fbaafcb20834ff34035503c40e0ff9ad 83424 0 83424	Отлично, я теперь обезьяна. Спорим, с этим\nДжонсом такого не бывало?
+cue f794fb9002cb022ffed100a70aebfbbafa69fb17057b01bd038ffcc90df0f9ac 36743 0 36743	Так, это уже смешно.
+cue f795fbb707c2fc4d008a011f0d07f9ecfc10fd7607feff5603be02e10c57fb76 137571 0 120725	Два. Я так и не извинился перед доктором\nКрейном за то, как с ним обошёлся. И ещё я не
+cue f795fbb707c2fc4d008a011f0d07f9ecfc10fd7607feff5603be02e10c57fb76 137571 120725 137571	смог спасти…
+cue f799fbe1033101cbfe1200b70b6dfb31fab8fb96048002ee0273fdef0d46fa6e 52580 0 52580	Хм… Чтобы взобраться, нужны кирки.
+cue f79afb9e06c8fd60fecf01540c94fa0afc2dfb1d065700fb026301b80df2f9bf 239108 0 83979	Кажется, именно тогда Николь начала в меня\nвлюбляться. Ну кто её осудит?
+cue f79afb9e06c8fd60fecf01540c94fa0afc2dfb1d065700fb026301b80df2f9bf 239108 83979 159794	Всё стало очевидно, когда она подарила мне\nсвои любимые ледорубы.
+cue f79afb9e06c8fd60fecf01540c94fa0afc2dfb1d065700fb026301b80df2f9bf 239108 159794 239108	Я обещал помочь ей найти отца и отправился\nисследовать снежные горы.
+cue f79bfc2a0545fe9cfeba00c60afdfa7cfb8bfd78055301cb01ca032c0d06fa75 25720 0 25720	Надо погасить факелы.
+cue f7a5fb76070ffd18ff2801be0ceef9fafccffc20077cffe002d402ec0e23f99e 199541 0 86351	Лич так и не стал лучшим пилотом, но хотя бы\nоставил мне самодельный плот.
+cue f7a5fb76070ffd18ff2801be0ceef9fafccffc20077cffe002d402ec0e23f99e 199541 86351 191372	С ним я рассчитывал внимательнее исследовать\nводопад возле места крушения и найти проход в
+cue f7a5fb76070ffd18ff2801be0ceef9fafccffc20077cffe002d402ec0e23f99e 199541 191372 199541	пещеры.
+cue f7a5fe2a024c02ecfbc4fb190b46fb67fb07ffd3065e00fe00f8fd190dfff9ba 88742 0 88742	Легенда о затерянном волшебном городе.\nДурацкий миф.
+cue f7adfb920709fb6fff94008007410003fdc7fbc50a20fb5802b602de0cf4fab6 37897 0 37897	В них ключ к будущему моего народа.
+cue f7b3fcb007fafb9fff5bff630c59fa7ffa80fb270715000b02cf00d70d4afa7b 82717 0 82717	Похоже, чтобы взорвать это, нужен динамит.\nМожет, найду его позже и вернусь.
+cue f7cafcee07cefbffffd8ffd30ccffa39fc39fb9b05f20151037aff770e47f985 96376 0 96376	Часть рун не разобрать. Может, тот шаман, о\nкотором ты говорил, сумеет их прочесть?
+cue f7d0fb7d020b0365fc7e008d0cd4fa56fa4bfb6e062a0114000300860eb1f8f8 11916 0 11916	Что там написано?
+cue f7d3f98f091ffbe6016002c50db3f970fab0fad10a26fd19050f02740dc9f9fd 34391 0 34391	Красиво звучит, но я не верю.
+cue f7d7fcbd069dfe07fee700f50c5efa5afad2fb68061d0135029f000d0e0bf9ab 132900 0 76745	Теперь, когда Сент-Клер выбыл из игры, стало\nясно, что настоящая проблема — Пуска.
+cue f7d7fcbd069dfe07fee700f50c5efa5afad2fb68061d0135029f000d0e0bf9ab 132900 76745 132900	Надо добраться до Микая прежде, чем он\nпоймёт, что я сбежал.
+cue f7d8fc6f033d0268fded014d0b52fb4cfa8afba2058e01e20166ffc80d81fa37 47468 0 47468	Хм… Что-то знакомое.
+cue f7e5fc2d03d9018cfeac01b10b01fb2ffbb7fb2705b60196025ffebf0d98fa10 199550 0 88824	Первая часть моего плана выполнена: спасти\nпринцессу из лап злых бабочек.
+cue f7e5fc2d03d9018cfeac01b10b01fb2ffbb7fb2705b60196025ffebf0d98fa10 199550 88824 199550	Теперь пора переходить ко второй: меня должны\nпринять в деревне с распростёртыми объятиями.
+cue f7e9fb35078bfd28ff7c00bb0d4ef9aafca6fb67082bff4302da02c80e64f962 285020 0 96884	Конечно, я не мог отказать Биттенбиндеру в\nпомощи. И Николь, похоже, была единственной
+cue f7e9fb35078bfd28ff7c00bb0d4ef9aafca6fb67082bff4302da02c80e64f962 285020 96884 130681	девушкой на сотню миль вокруг.
+cue f7e9fb35078bfd28ff7c00bb0d4ef9aafca6fb67082bff4302da02c80e64f962 285020 130681 229818	К счастью, Лич срубил то дерево, и я решил\nзабраться на него и вернуться той же дорогой.
+cue f7e9fb35078bfd28ff7c00bb0d4ef9aafca6fb67082bff4302da02c80e64f962 285020 229818 285020	Вскоре я получил гораздо больше, чем\nрассчитывал.
+cue f7f2fb4f07c7fd2f002601cd0ce9f99efd75fba607eaff7c032003c40df0f9da 49494 0 49494	Хм, похоже на остатки костра.
+cue f7fafb7906e9fd32fefb00790c63fa77fc38fae5068f00c3026102540ddef9dc 243532 0 67307	Никогда не понимал, почему принцесс вечно\nнадо спасать.
+cue f7fafb7906e9fd32fefb00790c63fa77fc38fae5068f00c3026102540ddef9dc 243532 67307 139510	Но если местным от героя нужно именно это, я\nуж постараюсь.
+cue f7fafb7906e9fd32fefb00790c63fa77fc38fae5068f00c3026102540ddef9dc 243532 139510 243532	Хотя я ни разу не встречал принцесс, ни одна\nне устоит перед обаянием Гарри Питфолла.
+cue f802fc5505b00007008b00310b24fb34fc57fde0043c0331030501170e1ff983 53555 0 53555	Нет! В лоб их не взять!
+cue f807fc350475ffc5fbccff390b7dfb37f946fa91053d020dfff501d00e0bf9b1 44531 0 44531	А эта штука как-то связана с твоим дурацким\nмифом?
+cue f80cfa5d0a8afa71fd9201440d0ff9b1fae8fbee0968fdc8027003390db2f9e0 10871 0 10871	Отлично.
+cue f80dfdf2089bfc99009003030d80f94cfb69fdea0a61fc87055100dd0e28f972 36470 0 36470	Вот так, беги к мамочке!
+cue f811fb840799fb2b0093010d0c38fa99fd68fce709c0fbff044602250da1fa18 231564 0 119248	Я тут покопался и выяснил, что Эльдорадо\nпостроен на руинах другого древнего города. И
+cue f811fb840799fb2b0093010d0c38fa99fd68fce709c0fbff044602250da1fa18 231564 119248 231564	тот почти точь-в-точь как сам Эльдорадо!\nНиколь и Пуску это очень заинтересовало.
+cue f822fc440721fbf1fffe00dc0c57fa50fcbcfc2e079fff550319031a0d49fa73 279414 0 112790	Никки действовала сгоряча, и, возможно, мне\nстоило пойти за ней. Может, всё сложилось бы
+cue f822fc440721fbf1fffe00dc0c57fa50fcbcfc2e079fff550319031a0d49fa73 279414 112790 120481	иначе.
+cue f822fc440721fbf1fffe00dc0c57fa50fcbcfc2e079fff550319031a0d49fa73 279414 120481 180721	Но у меня была задача: обыскать остальные\nгоры.
+cue f822fc440721fbf1fffe00dc0c57fa50fcbcfc2e079fff550319031a0d49fa73 279414 180721 279414	Если там ещё были исследователи, которым\nнужна помощь, я непременно их найду.
+cue f82afbc4066efcd7ff8601f90cf1f9e2fc3efbf5072800350337024b0dcdf9f4 214999 0 109999	Вот и весь мой великий план: нарочно попасть\nв плен к людям Сент-Клера, добыть последний
+cue f82afbc4066efcd7ff8601f90cf1f9e2fc3efbf5072800350337024b0dcdf9f4 214999 109999 193749	артефакт, а затем исполнить древнее\nпророчество и спасти Эльдорадо.
+cue f82afbc4066efcd7ff8601f90cf1f9e2fc3efbf5072800350337024b0dcdf9f4 214999 193749 214999	Ну и язык у меня.
+cue f82ffa4306d2fae70080fdd30b8afa22fb8cfb950845fd39039000480d47f9e1 23620 0 23620	Чёрт, как темно!
+cue f835fc8e0733fb8801c2fe3a0c14fa5dfd8eff410710ff81038300910b1ffc8d 43895 0 43895	Фу, тут без противогаза никак.
+cue f837fe7f05dcfd7b003302b70b75fb16fce6fe460747ffac031503c10c35fb8b 49148 0 49148	Ты тот, о ком говорилось в пророчестве.
+cue f852fc61055b00bafd2500d90cbaf9cdfa68fb6e09e2fcf6022301d30dcff9cc 23413 0 23413	Ты же собиралась ждать снаружи.
+cue f853fc3102a6fe73fc72fbd40960fb83f9f6f9f70623fd4cff1efde40a7bfc4d 23983 0 23983	Спасибо! Спасибо!
+cue f858fc080aa4fa84039afee10dc2f95afcb6fc090bfcfaa50744ffbf0d42fa91 30052 0 30052	Пора показать класс!
+cue f85bff1e022b033cfcb7faab0b9dfae8fbae00a804e8027e02c6fcfc0e52f948 37737 0 37737	Ну и что дальше?
+cue f85dfcdc072bfc95005effcc0c21fa5bfcc1fc560721ffff02e701cd0d2ffa74 48265 0 48265	Пожалуйста, сними меня.
+cue f85dfd2905ecfbc4fede01c20ba4fa47fbf4fd2b07bbfdaf02c303380a4dfd30 46251 0 46251	Ух, да вода ледяная!
+cue f85efc2c0808fb72ffe8005f0d0bf9b2fcc7fbf4078affa303a700440dcff9f1 239120 0 88039	Узнав, что Биттенбиндер пережил крушение, я\nрешил идти по его следам и попытаться
+cue f85efc2c0808fb72ffe8005f0d0bf9b2fcc7fbf4078affa303a700440dcff9f1 239120 88039 114125	напроситься в попутчики.
+cue f85efc2c0808fb72ffe8005f0d0bf9b2fcc7fbf4078affa303a700440dcff9f1 239120 114125 184774	Я и понятия не имел, что в итоге могу стать\nобедом ягуара-демона.
+cue f85efc2c0808fb72ffe8005f0d0bf9b2fcc7fbf4078affa303a700440dcff9f1 239120 184774 239120	Так что я отправился в путь с новой флягой в\nруке.
+cue f85efc42079bfca00032ffeb0c9afa24fd38fbc406f0004c038500670dbbfa04 199327 0 97372	Получив щит, я понял, что смогу пройти через\nПоляну бабочек на территорию мятежников.
+cue f85efc42079bfca00032ffeb0c9afa24fd38fbc406f0004c038500670dbbfa04 199327 97372 182143	Посмотреть, чем они занимаются. Кто знает,\nможет, найду там пару связанных
+cue f85efc42079bfca00032ffeb0c9afa24fd38fbc406f0004c038500670dbbfa04 199327 182143 199327	исследователей.
+cue f86bfccd060fff84fabafc860e01f911f87afa640b29fbe6fe06fd240e04f9bf 10970 0 10970	Прости.
+cue f86dfcfa072dfbd6006eff8e0c9efa42fc9dfdd20740ffd4030f01ba0d69fa5b 208559 0 96741	Тут мне стало не по себе. Ни битвы с духом,\nни артефакта, а отец Никки погиб.
+cue f86dfcfa072dfbd6006eff8e0c9efa42fc9dfdd20740ffd4030f01ba0d69fa5b 208559 96741 199764	Я решил вернуться в лагерь, поговорить с\nБиттенбиндером и, если получится, утешить
+cue f86dfcfa072dfbd6006eff8e0c9efa42fc9dfdd20740ffd4030f01ba0d69fa5b 208559 199764 208559	Николь.
+cue f875fbe308cffc57fdbb00b90cf1f9dcfb3efbb3091afe0201fe02dc0d58fa6b 57239 0 57239	Нет, это парень, который выглядит и говорит\nсовсем как я.
+cue f878fc4b03c2014bfef7fe5b0b19fbc9faccfc1305b601c203fcfd250dbdfa16 20064 0 20064	Это же камера от колеса.
+cue f878fd87094bfbd801fd03810e0ef926feec03280abefc65059201750e7ff94d 63644 0 63644	Не бойся. Я не дам этому психу тебя обидеть.
+cue f87afa370886faeb01d9fdbc0ca6fa3df9faf9950831fe3804beff700c9afb1d 44826 0 44826	Вроде всё верно. Но откуда ты знаешь?
+cue f880fb40026a0143fdb1ffb309eefb38fb43fbd5038b03b0012dfb840b46fc62 13258 0 13258	Прости, что?
+cue f883fdb202ac036cfd41026f0af1fc1afa4dfd5c065600d4006200c60d14faa9 21335 0 21335	Скажи "пожалуйста"!
+cue f887fab206c9ff31feb7005d0c89fa5ffba2fafb04cb02f5025b02140e0af9a9 35804 0 35804	А с тобой теперь что будет?
+cue f889fc2e08b1fd0dffba03190d24fa18fb2ffbe408cafebe040203510e76f95a 34403 0 34403	То есть голосовые связки?
+cue f88cfd4d06ddfc0e00a700a60cdcfa0cfc6efd3707dfff5202e403880d93fa2b 60125 0 60125	Удерёт в ту дверь — мне тела не вернуть!
+cue f88efcf300b70291fa1ffabe0ad4fbfcf955fbe5056f01d8fcf2fbe20ca9fb04 14167 0 14167	Скоро увидимся.
+cue f893fc420702fbce020c03330cbffa14fedffe8d099efc1a059001a10d4bfa64 101902 0 101902	Обожаю твой острый язык. Напомни как-нибудь\nего отрезать.
+cue f898fcef07cafaeafff2ff550cb7f9e9fbe7fd650877fe0b034c01b50dbcf9e6 64109 0 64109	Сможешь забраться сюда, на уступ? При свете\nтвоего факела я хоть что-нибудь увижу!
+cue f899fc1303e101a00074fd480bf4fa8bfb33fc010542025a04c4fb1e0e38f972 39804 0 39804	Где Николь? Я отправил её сюда.
+cue f89bfca105d6fe10ffb0fffe0ba3fa7cfa76fbb70541023801ae04de0cf1faa4 26723 0 26723	Держи.
+cue f8a1fb0006f2faf500a2ff1a0892fe66fba3fcc20955fb72041701f60cbafacf 44137 0 44137	Понял. Вы тут из-за...
+cue f8a9fc200940f9c000a6ffbc0b9afb39fcc3fac20a19fb7b048901600d7bfa1e 90333 0 90333	Знаю, вы в ярости, босс, но полегче. Простак\nсбежал, но мы его здорово потрепали.
+cue f8b0fd690712fc1dff1602790b5efb6efc9dff7e06de005b02bc01dc0bdafbf3 31580 0 31580	Мечтай.
+cue f8b3fd79064afc2400c302b90c69f9fdfdc1fda608dffc74049002310cd8fac1 141815 0 141815	Тот раунд за тобой, Гарри. Но теперь я играю\nвсерьёз.
+cue f8b4fc010b09f994003a00c20d84f999fb42fa660aeffb76051800e70d7ffa4d 44823 0 44823	Отмечу это на карте, чтобы потом вернуться.
+cue f8b5fd8506c0fc56ff6300c70c56fa30fc3bfc6b07c4ff1202cd02590d61fa48 117925 0 117925	Исследую содержание хлорофилла в тропической\nлистве. Сними меня! Стреляй из пращи!
+cue f8b7fd95071dfc20ffd102fb0d16f9adfd80fdb908cafdf0032d03b50d36fa87 130087 0 104827	Ты не понимаешь. Это пророчество может быть о\nмоём отце. Я должна узнать. Мне нужно
+cue f8b7fd95071dfc20ffd102fb0d16f9adfd80fdb908cafdf0032d03b50d36fa87 130087 104827 130087	поговорить с Пуской.
+cue f8b8fbb601f00265fdf2fedb0ac6fb8afac0fb0404be02980237fc540c6dfb45 34522 0 34522	У него дар речи.
+cue f8bbfcf704c3ff3ffcb400580c2afa6af9b6fa9606e3003e010e02370daff9f5 24987 0 24987	Мне нужно кое-что тебе сказать.
+cue f8c1fb9c0652ffd5fc88fe9f0d11f9f3fadbfb090a39fcfd0048003a0e66f949 13872 0 13872	Что тут написано?
+cue f8c1fc2b0697fd6f0054ffeb0bbcfae9fb93fcbb07200040028f03610d3cfa7c 19443 0 19443	Эм… Извините?
+cue f8c3fcd809aefaeffcaa00490c49faaffa85fc21076effc4011103640d86fa51 14422 0 14422	С ума сошёл?
+cue f8cffd4b094afb52019601d60d58f9a3fb34fd08097efd7104a602d70cfdfac7 123401 0 123401	Вот тут ты ошибаешься. Я не тот самый. И не\nвторой. И даже не седьмой.
+cue f8d3fc6407d7fbae024401b80d16f9f1fe4000560b77fa78060701270d84fa33 76789 0 76789	Так, удар снизу — и сбить вон тот столб.\nПонял!
+cue f8d7fc3707c5fcd5ffdcff050cb0fa13fc75fc9c060d016d028f021a0cf9fac3 175495 0 107602	Эй, Сент-Клер всё ещё рыщет поблизости. Я\nстолкнулся с ним и его проводником Пуской.
+cue f8d7fc3707c5fcd5ffdcff050cb0fa13fc75fc9c060d016d028f021a0cf9fac3 175495 107602 175495	Похоже, он шаман. Ты бы не поверила, что он\nвытворял!
+cue f8defb9b0808fbfe022701d00c54faa6fda5ffb40b69fa3d05c5014a0c05fbb9 57462 0 57462	Слушай...
+cue f8e0fc82035b00c3fb3afc180b6dfaa2f911f9af0815fd58feb7fedc0bf8fb95 8851 0 8851	Спасибо!
+cue f8e0fd140772fd5bff47fb640d31f9e2fa67fb720a19fce302f3fbbe0e43f977 32150 0 32150	Какой ещё обряд?
+cue f8e2fc3407b1fdd7feb4020b0c82fa4cfb73fb03086bfee2028a016a0e42f96d 21540 0 21540	А ты тут при чём?
+cue f8e2fcb30627fc05ffd200dc0b60faf1fd2cfd67062e00af028803090cf8faa3 72918 0 72918	Бабочки, значит? Попробую приманить их\nфакелом.
+cue f8e2fde805adfe51fcbb00590b4ffb5cfa22fc26085efe21008300240de3f9c7 31008 0 31008	Стреляй по опорам!
+cue f8ebfc2b0734fd0eff69fe890c46fa1ffb38fae7056101d702f3fef90d70fa3a 129253 0 129253	Да, колдун дал ему дар речи. Я это уже понял.\nИ не раз. Ну, скажи что-нибудь.
+cue f8edfc6603db01a1fe7dfede0ce5f9d2fae3faee072a0024032cfcdd0de4f9c9 61994 0 61994	Говоришь, дар речи тебе дал колдун?
+cue f8edfd3904150068fd61fc4e0bc7f9d7fa88fc29069a00520059ff930d91fa08 10032 0 10032	Ай!
+cue f8fafc530661ff35fe4e01010c4cfa40fb54fa8d0875fed3027f01920deff9c0 56328 0 56328	Продолжай. Доктор Любовь ведёт приём!
+cue f8fefdc40713fbbffff300590bd1fb0cf9cdfb8a066200f6035e01cd0c0bfbc4 38278 0 38278	Эта змея? Она дохлая.
+cue f8fffd7e073efc64ff48fe800c11fa99fb32fcc205ef011102b2fe8e0b97fc2c 108548 0 108548	Здорово! Страница справочника! Супербег! Где\nты её нашёл?
+cue f900fe830395011dfdb7006d0aeffaecf9cffcd406d4002b0096025a0c1ffb50 7064 0 7064	Спасибо.
+cue f902faf007d2fb2a0066fcca0c2bfa3ffcbffc24081bfdb903d9fe720b9bfbff 32589 0 32589	Ну и жара, просто не верится!
+cue f905fc46065ffe0cff7bfefe0b86faa1fc29fb8e057301b102adfed00c43fb6b 66051 0 66051	Включаю обаяние. Пока на полсилы.
+cue f906fd8207d9fbb3ff3402290cdcfa1cfc46fe700b0dfa8902e7035e0d3afa88 18314 0 18314	Ты из прошлого?
+cue f909fabb0818fd4bfee4017d0d4df9d8fd39fd3407e9ffa8022003b60e3cf991 31840 0 31840	Мы с Николь нашли его останки.
+cue f90cff5a066ffd9dff29fe9e0acafbcafaedfcfa04fd023c022601090d50fa76 111689 0 111689	Тут какое-то пророчество о человеке, который\nизменит время.
+cue f90efb5a041f0218fea201260bb7fb75fb90fb5d07eeff5901e000c00e4ef972 11792 0 11792	Как его зовут?
+cue f90efc9c071efb9900fb00ef0d1bf942fdadfe73097efbe503e902790c23fb6e 44024 0 44024	Гарри, рад тебя видеть! Держи плот!
+cue f912fdd007aefb9a003202280c9cfa03fca1fce9094dfcb00461023d0cc7fadf 150095 0 129555	Ну надо же! У дурачка прорезались зубки.\nХа-ха! Убирайся, и, может быть, я оставлю
+cue f912fdd007aefb9a003202280c9cfa03fca1fce9094dfcb00461023d0cc7fadf 150095 129555 150095	тебя в живых.
+cue f919fed1097dfafcfd5601910d1bf9a7f9cefca9087bfe9c02f702940d85fa42 28716 0 28716	Ты был весь в личинках?
+cue f91afcac0736fe1102ebfd7e0bd7fae6fc42fcbb0609018602fa02ff0d74fa4a 79481 0 79481	Почему ты веришь Пуске, а не Микай? Что он\nтебе пообещал?
+cue f924fbe208fefbc101a403c60da8f991fe64ff1b0acafc15056602370d3cfa96 87339 0 87339	Не особо. Это моё время. Каждый день я делаю\nего своим.
+cue f925fcb30ba8fa80011a03ac0d3afa2efdc1fec60dd3f9050540022e0dd4fa00 44148 0 44148	На земле подобрал. Они тут везде валяются.
+cue f926fd86073ffba600c3010f0c16fa8dfbb1fc0b08effcfa045a023c0c89fb2f 613836 0 116269	О нет! Дохлые змеи опаснее всех! Идёшь по\nтропе, видишь дохлую змею.
+cue f926fd86073ffba600c3010f0c16fa8dfbb1fc0b08effcfa045a023c0c89fb2f 613836 116269 220570	Поднимаешь её, чтобы разглядеть, и скользишь\nна гнилом манго.
+cue f926fd86073ffba600c3010f0c16fa8dfbb1fc0b08effcfa045a023c0c89fb2f 613836 220570 294094	Ты летишь на спину, змея взмывает в воздух.
+cue f926fd86073ffba600c3010f0c16fa8dfbb1fc0b08effcfa045a023c0c89fb2f 613836 294094 422332	И вот лежишь ты на земле, беспомощный, а\nсверху на тебя падает дохлая змея.
+cue f926fd86073ffba600c3010f0c16fa8dfbb1fc0b08effcfa045a023c0c89fb2f 613836 422332 538602	Мёртвые глазки уставились прямо на тебя,\nмёртвая пасть распахнута...
+cue f926fd86073ffba600c3010f0c16fa8dfbb1fc0b08effcfa045a023c0c89fb2f 613836 538602 613836	И мёртвые клыки вот-вот вонзятся тебе в шею!
+cue f927fa4508d4fac30045fe550cf4f99bfcc5fa3a07e7ff0b03da00930d0afaa0 91423 0 91423	Босс, дело вот в чём... Мы не знаем, о чём он\nговорит. Но мы схватили его и заперли.
+cue f92afd7105d1fab50006fee5080ffebefb3bfc690a13f9de038101810cd0fa99 25139 0 25139	Хочешь услышать одну странность?
+cue f92efd440960fb4e027402a00d0afa3cfc01fd820ab1fbfb0608017f0d83fa4d 33936 0 33936	Уйти от тебя? Отличная мысль!
+cue f92ffb990675fa86005ffd730ab9fa50fc82fc49078ffc8f038cfd340cccf9e5 9926 0 9926	Есть!
+cue f92ffd3302c2ff91f94af96f0a14fb8bf94afb6004bd0212fc79fc180b10fc87 9876 0 9876	Спасибо!
+cue f934fcb0090ffbc1001d00eb0d60f991fc49fcdf07bbffd3033b03110decf9d5 162966 0 98241	Отец любил приключения больше, чем нас.\nОднажды просто ушёл. Всему меня научил доктор
+cue f934fcb0090ffbc1001d00eb0d60f991fc49fcdf07bbffd3033b03110decf9d5 162966 98241 162966	Крейн, профессор из местного музея\nестественной истории.
+cue f93afe5e050b00bcfe1500c50cb0fa50fa83fcdf0806ff5801dd00350dfcf9d2 22397 0 22397	Надо посветить.
+cue f93cfcfe0755fcb2ff6001c50d1ef9c3fc24fbee07a6ffeb0308032a0dd5f9ea 67948 0 67948	Видимо, теперь нам здесь жить. В своё время\nмы уже не вернёмся.
+cue f93ffcc20821fbffff92027f0d1bf9b2fce9fd6c088bfeb1034203690ddff9db 63776 0 63776	А кто, по-твоему, уговорил принцессу\nвернуться с бабочками?
+cue f942fd46022a00b4fc0bf9a20b27fb66fb55fbea055501b0ff5efbbf0d60fa54 17488 0 17488	О чём-нибудь жалеешь?
+cue f94bfcf109b9fbe4fe1cff3b0d9ff966fad1fabe0acdfc7b023b01e20ec1f906 29468 0 29468	Так зачем вы здесь?
+cue f94efb670960fa8a035afe000d75f98bfc98fb060b12fb1c057c003f0d4afa65 15398 0 15398	Темновато.
+cue f951fab507ebfc07025000810d5ef9bffec3febe0a76fbef04a402730b21fca7 67443 0 67443	Гарри. Некоторые зовут меня Гарри Питфолл.
+cue f952fc3d0838fbde011bff650d06f9bffd0cfe9a0966fdc2037802e30e0ef9af 35318 0 35318	Я думал, ты возвращаешься в лагерь.
+cue f952fdc406effaf5ff26fff50c16f9fcfb80fc7e0874fd7a02e902020d2cfa54 72831 0 72831	Снятие гирокоптеров с деревьев пока наука\nнеточная.
+cue f953fca00742fc5cff8f03140dd1f92dfcfdfd880947fdd0034f01810e5df95d 32093 0 32093	Спасибо за моральную поддержку в бою.
+cue f954fdc708e1fc20022602b40d5ffa11fc24fafc09f2fd32053202310e65f97c 20567 0 20567	Что ты делаешь?
+cue f957fd48069afdc4fe85019a0cc4f9eefccefca407acff970252024d0da3fa19 134574 0 88844	Говорят, когда ягуар-демон с огненной слюной\nвот-вот тебя прикончит,
+cue f957fd48069afdc4fe85019a0cc4f9eefccefca407acff970252024d0da3fa19 134574 88844 134574	перед глазами проносится вся жизнь.
+cue f95afd3d098afb11027801aa0b85fb81ff8eff470d1af8ea062800b00de8f9c1 45232 0 45232	Ай! Горячая ванна слишком горячая!
+cue f95bfcc00355013cfe3dff7f0c19faa4fb0efa9205d3016001aefd240e07f9a9 43331 0 43331	Не всем ягуарам дано.
+cue f95bfd2d04740061ff3f009e0bf7fabefc2bfc2d06a800700342fcf40deef9bf 106622 0 106622	Вы нашли хрустальный череп тольтеков и\nдоказали, что свет в нём замедляется!
+cue f95cfcf70765fc540045019d0c88fa2dfd94fc8907a9ff9d0350034b0db1fa0d 251046 0 123419	Знаешь, я могу не выжить. В следующий раз ты\nувидишь лишь моё изувеченное тело. И будешь
+cue f95cfcf70765fc540045019d0c88fa2dfd94fc8907a9ff9d0350034b0db1fa0d 251046 123419 251046	думать только об одном, жалеть лишь об одном:\nчто не поцеловала меня перед уходом. Так что…
+cue f95efe0e04290111ff70008a0ae7fb15fb00fcb704d7027802d9fe350cc7fad6 80826 0 80826	Не обращай внимания. С тех пор как пропала\nпринцесса Микай, все на нервах.
+cue f95ffd5e02d502abfbf7fb180ac5fb8cf94efa4e04630351ff61fd640c8afb15 41412 0 41412	Прости за то, что я сказал.
+cue f95ffe93036a0249fe1000f20c32fa1efad0fc4505c001c50232fec80e14f98a 25767 0 25767	Рискованный план.
+cue f960fc7a092bfc11034cfe550d40f9dafc92fca407720023049e018b0e6ff955 50843 0 50843	Знаешь, жизнь как-то усложнилась.
+cue f962fcbc046600f7fdb000950bf8fad0fb1dfb0e041503a2024dfea00e38f97a 40077 0 40077	Эй, принцесса! Что случилось?
+cue f962fe66018902b1fd960117086dfccbfa15fc11046e025c0064fe3b0ce3faa2 17632 0 17632	Это правда?
+cue f963fdea08b8fb0402adff310cdbf981fca7fe670af7fa7c04ea01970cf0fa77 30823 0 30823	Личинки! А-а-а!
+cue f966fb9007d7fb85010fffa20d00f9e5fdcafcc70839ff00036f02850ddaf9e1 164426 0 72116	Ладно. Закончишь - иди в лагерь по следам\n"Гизмо".
+cue f966fb9007d7fb85010fffa20d00f9e5fdcafcc70839ff00036f02850ddaf9e1 164426 72116 164426	Я проверю пещеру, куда сбежал Сент-Клер. Вот\nбы чем посветить...
+cue f96aff1a0766fc3800e102600c1ffaacffb9fc2e07f6ff0103b7036b0d3dfa8d 178968 0 136758	Без тебя испанцы перебьют всех жителей\nЭльдорадо. Хоть это и случится пятьсот лет
+cue f96aff1a0766fc3800e102600c1ffaacffb9fc2e07f6ff0103b7036b0d3dfa8d 178968 136758 178968	назад, виноват будешь ты.
+cue f96cfbc406d2fd62ff8d008f0b7dfad0fc0ffa5506b1008602de02ad0d75fa23 95536 0 95536	Ты смотри, опять ты! Квикло к твоим услугам.
+cue f96ffdcc07e6fb5200ba01c20cedf9cafd4bfcee098afcc2046902400d25fa81 194496 0 136313	Всё верно. Что ты можешь ей предложить?\nУтешение? А я верну ей отца. Откажешь ей в
+cue f96ffdcc07e6fb5200ba01c20cedf9cafd4bfcee098afcc2046902400d25fa81 194496 136313 194496	этом — у тебя камень вместо сердца.
+cue f970fc74072bfd00fef701cd0d0cf9f1fdadfc8e0644014f028b02a00e35f990 120799 0 108851	Не пробовал направить энергию в другое русло?\nЗавести хобби? За кабанами гоняться,
+cue f970fc74072bfd00fef701cd0d0cf9f1fdadfc8e0644014f028b02a00e35f990 120799 108851 120799	например?
+cue f971fa8a096ffac50312fcb30d27f9c4fdeffea00989fd5d038101df0c6dfb50 41384 0 41384	Ты прямо помешан на убийствах, да?
+cue f973fe0b0833fbbeffee032e0d1af9befc98feff0977fd050449026f0d0efaad 41868 0 41868	Думаешь, этой штукой меня заденешь?
+cue f977fdf706a8fe3fff4d00e00c3dfa6ffb38fc2f0577021a02d201b00e57f959 59149 0 59149	Пойду поищу белку. Вы оба явно с приветом.
+cue f97afcda0876fae00057ffc50da2f943fc22fb1e08f6fe25040201650dc6f9fc 75598 0 75598	Её можно понять. По-моему, Маккалистер больше\nдумал о себе, чем о дочери.
+cue f97cfde006e0fbf900a103240c1bfacefe51fe150870fdfe041e03140de1f9d2 128121 0 128121	Гарри Питфолл! Наблюдаешь за птицами?\nЛюбопытная пташка.
+cue f984fd3a06dafd350115ff380ce2f991fd1dfc8c0720ffe302c7028a0db5f9d2 14905 0 14905	Это неправда.
+cue f984fde208c2fb3202cbfe360d04f9dcfde3fee20966fd9b041602470ddcf9e2 61836 0 61836	Она сможет, если я смогу, а я хочу, чтобы\nсмогла. Значит, сможет.
+cue f985fc5e06f7fc35fe9400bb0c12fa92fcc1fafa063600cd024601280e11f997 209981 0 107104	В награду за годы бескорыстной помощи бедным\nпсам, котам, учёным и туристам.
+cue f985fc5e06f7fc35fe9400bb0c12fa92fcc1fafa063600cd024601280e11f997 209981 107104 209981	Здорово, если позволишь мне так сказать. А я\nмогу сказать, ведь я говорю!
+cue f985fdea0837fb6001cffeec0d4bf986fd37fe8a0954fd9c0354032b0d74fa49 345486 0 106395	Честно, Гарри, даже не знаю, что сказать. Она\nпришла и произнесла что-то вроде заклинания
+cue f985fdea0837fb6001cffeec0d4bf986fd37fe8a0954fd9c0354032b0d74fa49 345486 106395 210399	на местном языке. Вдруг открылся проход к\nруинам. Прямо перед глазами, будто всегда там
+cue f985fdea0837fb6001cffeec0d4bf986fd37fe8a0954fd9c0354032b0d74fa49 345486 210399 301254	был! Я спросил, откуда она знала. Она\nсказала, что шаман объяснил, как найти
+cue f985fdea0837fb6001cffeec0d4bf986fd37fe8a0954fd9c0354032b0d74fa49 345486 301254 345486	проход, и что он поможет спасти отца.
+cue f987fece0960fbb50207037d0dc0f97afd9efdd10ca7f9b305b501ca0d72fa5e 27159 0 27159	Вот это было странно.
+cue f988fbc909b0fc0a005ffe640e7ef883fc9efd120de4f88d042efdaa0ef2f8af 15232 0 15232	Ай!
+cue f989fcef071ffda300f4019c0c5dfa60fce6fc220839fef103a303270daaf9fd 64724 0 64724	А, вижу, ты познакомился с моим питомцем.
+cue f989ff1f0a27fa9fffdc03720dd2f90dfae9fdd40bf2fa4704e801d70d8ffa1f 46469 0 46469	Что, Сент-Клер, уже не такой крутой?
+cue f98bfda0049b0061fbd4fc6b0d39f985f98ff9d206740118fefbfeda0e90f928 32855 0 32855	Они вроде батареек?
+cue f98cfc480895fb77017a01290d8bf981fdf5fc5b09b2fd3e04ac027e0d42fa89 183103 0 111454	Дома есть один человек, доктор Дэвид Крейн.\nМне давно пора его навестить. А ещё хочу
+cue f98cfc480895fb77017a01290d8bf981fdf5fc5b09b2fd3e04ac027e0d42fa89 183103 111454 183103	исследовать глухие уголки Африки. Истоки\nчеловечества.
+cue f990fcc90783fbe7ff30009b0cabfa15fd67fc3407b5ff4202aa02690d43fa76 90009 0 80534	Послушай, пропала моя подруга Никки. И что-то\nмне подсказывает, что ты многое от меня
+cue f990fcc90783fbe7ff30009b0cabfa15fd67fc3407b5ff4202aa02690d43fa76 90009 80534 90009	скрываешь.
+cue f991fe7b0953f9f101deff790ca8f979fc45fe7c0b3ef9c005cdfffa0d39fa00 128137 0 128137	Ха-ха! Увидимся в пещерах!
+cue f995fbd708e7fe40fe7eff870ecff89ffc1ffb1a0c5cfb440284fd870efef8dc 14100 0 14100	Или нет?
+cue f995feb5093bf99f0067028b0c31fa39fc13fdf10adafa0e0473026e0cbafad8 48525 0 48525	Получай, ходячий арсенал! Ну, кто ещё хочет?!
+cue f997fe6a04f4ff37fecbfd860a6efbc1faeefcbe050e01f20262fed40ca4fb0e 74410 0 74410	Пуска, верховный жрец Эльдорадо, убеждал нас\nсдаться.
+cue f998fcd607f0fc0b019b01f10daff95bfe34fdf309a3fd8303f603370de8f9e8 28184 0 28184	И всё это надо сделать сегодня?
+cue f99dfddb07c6fb1eff7503370c12faacfd9ffd290b01fa35037a03030c17fb87 30618 0 30618	Отдай реликвии!
+cue f9a2fec406b6fca1006703720991fd9afb32fcac0998fc2204a002700c85fb2d 33038 0 33038	Заходи как-нибудь ко мне в деревню.
+cue f9a4fcec0824fb88029d011e0d1afa0bff29fe4f0984fd7b049902b90dc3fa0a 81631 0 81631	Понимаю. Ты унижаешь меня, чтобы скрыть свою\nлюбовь.
+cue f9a4fd5005a3ff18fe6300d70c7cfa13fb3ffb79087efe76011ffe800de4f9ab 19272 0 19272	Кто ещё выжил?
+cue f9a6febe0700fbbb000501050c4cf9d3fcd1fd4c07cbfec902e602ee0cdffaa6 143303 0 98430	В благодарность дарю тебе мой\nвысокотехнологичный плот. Он создан по
+cue f9a6febe0700fbbb000501050c4cf9d3fcd1fd4c07cbfec902e602ee0cdffaa6 143303 98430 143303	секретным законам плототроники.
+cue f9a8fbd30960fb08013e01240deef931fe26fd960b05fbea041b02ae0d62fa6e 56473 0 56473	Если тебе от этого легче, мой отец тоже был\nнеудачником.
+cue f9a8fe9c0834fb3e01d6fedc0cbdf99efca0003e0953fceb054dfe630c8afb08 26534 0 26534	В жаркой ночи.
+cue f9abfd980763fd74006cfe960bf5fabcfc45fbc406af0096033600720dd8f9e6 78963 0 78963	К счастью, самый храбрый кот джунглей только\nчто спас тебе жизнь.
+cue f9affde1073afb30004a005d0af6fba7fbf4fcb10a4efaa403dd02640c97fb0f 168844 0 113421	Уф, ты спас меня от множества колотых ран.\nПодарю тебе кое-что бесценное. Динамит! Когда
+cue f9affde1073afb30004a005d0af6fba7fbf4fcb10a4efaa403dd02640c97fb0f 168844 113421 168844	будешь что-нибудь взрывать, вспоминай меня!
+cue f9b0fec107b9fbdf00ecffce096bfdbefe1200670668002903b400ad0c7ffb27 19453 0 19453	Если ты хочешь.
+cue f9b1fd2b05200000ff0801e90bc9facefd3afbbb051f0236025800ea0e37f95e 76330 0 76330	Слушай, а что за прозвище, Питфолл? Часто в\nямы падаешь или это у вас семейное?
+cue f9b3fdf9027e03bffd91ffb80d20f9e4fba7fa48079fffc401b1fe620e61f95f 20055 0 20055	Это долгая история.
+cue f9b5fcd30899fb7e0344009e0dc5f93cfde6fc8c0a8bfbda056001e70d78fa4d 118464 0 81796	Да, только мы с доктором Крейном больше не\nразговариваем. Он разозлился, когда я бросил
+cue f9b5fcd30899fb7e0344009e0dc5f93cfde6fc8c0a8bfbda056001e70d78fa4d 118464 81796 118464	учёбу и подался в искатели приключений.
+cue f9b7fbcf0913fc410114fc9c0dedf929fd43fe270c23fa5c0458fc430dc0fa02 22246 0 22246	Маккалистер.
+cue f9b7fe6d08fffb51fe07020b0cfaf92efb51fc97093cfd42026c019b0cbffabc 31305 0 31305	Тут дама в беде!
+cue f9bafda4085efaf200adffcd0c9bfa14fcecfcde0999fc6303a5029c0cc7fae7 141483 0 115282	Она пытается вызволить беднягу из-под гнёта\nСент-Клера. Добрая душа эта девочка. Увидишь
+cue f9bafda4085efaf200adffcd0c9bfa14fcecfcde0999fc6303a5029c0cc7fae7 141483 115282 141483	её — передай привет.
+cue f9bbfc5e0892fbfc00c3fd6e0cdaf9dafc2dfbfa05550218036a003e0d40fa7c 80714 0 80714	В следующий раз застрянешь - зови. Я точно не\nприду.
+cue f9c2feb907cbfcddffe102190c85fa18fb40fcbe076a0001034f033e0d55fa65 131675 0 105588	Помнишь, как выглядел твой отец? Я видел, как\nПуска сделал то же самое с Сент-Клером.
+cue f9c2feb907cbfcddffe102190c85fa18fb40fcbe076a0001034f033e0d55fa65 131675 105588 131675	Теперь на очереди ты!
+cue f9c3febf07b8fb2d012901a30c0ffac6fc34fcfc0922fceb047b026c0d14faa3 115704 0 115704	Всё наоборот, Сент-Клер. Отдашь их мне — я\nсохраню тебе жизнь.
+cue f9c6fdb3036303060187fd130c8dfa84fea0ffd7076b001d0639fb2f0e60f972 52332 0 52332	Мистер Порох, знакомьтесь. Мистер Факел!
+cue f9cbfd840875fbfb021900140d40f9bbfe17fe91091afe2a03b303410d91fa39 230758 0 103529	Как раз вовремя! Микай сейчас вернётся в\nпрошлое и спасёт Эльдорадо. Ах да! Николь,
+cue f9cbfd840875fbfb021900140d40f9bbfe17fe91091afe2a03b303410d91fa39 230758 103529 204563	это Микай. Микай, Николь. А теперь давайте\nколдовать, путешествовать во времени и
+cue f9cbfd840875fbfb021900140d40f9bbfe17fe91091afe2a03b303410d91fa39 230758 204563 230758	спасать тысячи людей!
+cue f9cbfe10079ffa85012801e509f3fce9fda0fde60a48fae304c2020b0c7bfb1e 35910 0 35910	Ты ещё здесь? Убью!
+cue f9ccfebc0623fc42ff6801840be4f9b7facffb6a06f0ff9c032f02b10c4ffaf0 33608 0 33608	Эй, парни! Как жизнь?
+cue f9cdfe84030a02c3ffdd005a0ad9fb65fb81fd5a06ee0001042afc480d87f9f2 35776 0 35776	Спокойно, это всего лишь Квикло.
+cue f9cefcbc07bafbb1003200bc0cfafa0bfd55fc8d0865fedc036d02370d92fa38 104711 0 89608	Если тебя любит ребёнок, которому ты нужен, а\nты рискуешь оставить его сиротой, то ты, уж
+cue f9cefcbc07bafbb1003200bc0cfafa0bfd55fc8d0865fedc036d02370d92fa38 104711 89608 104711	прости, свинья.
+cue f9cffb460a1afbdb003302c40e4ef90afdedfe8f0b45fc350394037a0ecbf911 41895 0 41895	Ты разве не знаешь, что добро всегда\nпобеждает?
+cue f9cffe3c0780fb4900b902080accfc2ffdd1ff540be5f9af046902660d13faa6 40255 0 40255	Меня интересуют путешествия во времени.
+cue f9d0fc6007a3fc0000ac02490ad9fc5a006ffc3f0a63fb9d03f1034d0b8ffc3b 137952 0 137952	Квикло был прав. Я должен был тебя спасти. Я\nподвёл тебя, Никки. Я всё испортил.
+cue f9d0fe630824fc47ff2d01b60d42f96bfb0afbdd09f8fce503c7018f0e33f987 86421 0 86421	Решил стать героем? Спасти женщину ценой\nжизни в холодной ночи?
+cue f9d3fb6b0924fa4bfe70011e0cacf9bafd07fb0e088afdd603ca003b0c31fb64 8964 0 8964	Попался!
+cue f9d4fb030769fecbfe74ff650cf6fa6efd52fbb909d9fdb001ee00100ecdf907 14425 0 14425	И ты это знал.
+cue f9d4ff3e0788fc1100e602ce0be8fabffbfbfde2082ffe1c04ab02620c20fba1 67734 0 67734	Веками они понемногу накапливали силу. И\nтеперь…
+cue f9d5fc9e0794fbe0003e01580d68f976fdf4fd120986fd8c034c02d00df3f9d5 70891 0 70891	Думаю, Личу уже порядком надоело торчать на\nдереве.
+cue f9d6fd880799fbe600ccffc50bfdfacdfd44fd4007ccff20031e02bd0d06fabf 276137 0 192001	Возьми этот щит. Он защитит от оружия, укроет\nот солнца. На нём даже можно плыть по реке.
+cue f9d6fd880799fbe600ccffc50bfdfacdfd44fd4007ccff20031e02bd0d06fabf 276137 192001 276137	Правда, лишь пять секунд. Потом утонет.
+cue f9d6ff6d079ffd6eff1600a80c7efa51faaffc9806b900c8022d037f0debf9c8 77225 0 77225	Ба, да это Джонатан Сент-Мерзавец! То есть\nСент-Клер.
+cue f9dafd360829fc42007301c90c95fa77fdf1fd18088bfed6035603550da5fa22 76187 0 76187	Давно туземцев не пытал? Ты ведь так нашёл\nгробницу Инатука в Египте?
+cue f9ddfc7d0829fb5a018c01a80cd3fa08ffcafdab095afd740481026e0d2dfa92 67533 0 67533	Гарри, нельзя же всё время жить прошлым!
+cue f9ddfeda05a4fd55fecc01be0b23fb21fbcdfcef064b00d401f903c40c34fb79 86617 0 86617	Нужно его остановить. Отец предвидел, что\nчеловеку из этого времени…
+cue f9defa3208f6fa070012fced0beafaaffd4af9cf09c8fb910382ff5b0d43fa49 49095 0 49095	Темнее, чем в заднице кенгуру.
+cue f9e0fb83035b01faffaeff500a7efb95fda4fbc6059801c80411fc0b0b5afc46 38175 0 38175	Что ты сейчас сделала?
+cue f9e0fe150791fbe0005702490d31f97dfdacfe6a09c0fcb10429027a0d25fa8c 154438 0 119521	Вернусь в руины, где засели люди Сент-Клера,\nи дам себя схватить. Так я попаду в лагерь и
+cue f9e0fe150791fbe0005702490d31f97dfdacfe6a09c0fcb10429027a0d25fa8c 154438 119521 154438	украду последнюю реликвию.
+cue f9e1fcba08eefa6200d9fed80ca8fa1ffce6fc770b0cfa9d03f0019f0dcbf9d4 13907 0 13907	Попался!
+cue f9e3fa6103a502b1fc57fdd00ca9fa29fb95f9e20874fedeff13ff290dbef9f3 11002 0 11002	А ещё?
+cue f9e3fdf807c2fc2400c801680d3cf96ffd35fd2008edfe2d03b302af0e11f998 157648 0 117544	Они так говорят. Но я не верю ни им, ни ему,\nни ей. Вообще не доверяю местоимениям. А
+cue f9e3fdf807c2fc2400c801680d3cf96ffd35fd2008edfe2d03b302af0e11f998 157648 117544 157648	Эльдорадо, думаю, существует.
+cue f9e4fd5e07f3fb960125fee60d06f9c4fcfffcfd073affd4039301620e0df9b1 34078 0 34078	Доктор Маккалистер не был свиньёй.
+cue f9e6fc740876faec0206fde70d1ef9acfe0efe150861fe9a03be01790d65fa58 117456 0 102300	У меня вопрос. Биттенбиндер сказал, вы ищете\nКевина Маккалистера. А что искал сам
+cue f9e6fc740876faec0206fde70d1ef9acfe0efe150861fe9a03be01790d65fa58 117456 102300 117456	Маккалистер?
+cue f9e7fcb507a6fbb6008101770c4ffa30fe09fd0e083afe8303f902b00cc4faf0 300591 0 155663	Всё, хватит! Слушать больше не могу! Ты уже\nиспортила мне жизнь. Теперь и ему? Пуска же
+cue f9e7fcb507a6fbb6008101770c4ffa30fe09fd0e083afe8303f902b00cc4faf0 300591 155663 300591	его убьёт! А ты что здесь делаешь? Николь\nпропала, а ты тут играешь в угадайку с…
+cue f9e7fee40618fe63ff5702c10c28fa94fbbafd210778ffea025604540d58fa61 73136 0 73136	Все эти пятьсот лет он скитался по земле,\nпохищая чужую жизненную силу.
+cue f9e8fd250a23fb66021dfc160d8bf970fed2fed0067001170516fde60ceffadb 40596 0 40596	Время? Ты уверена, что правильно прочла?
+cue f9eafdce0601fb4afef800c409e8fb9afbe5fba808b9fac9030901770c3bfa86 8422 0 8422	Попался!
+cue f9ebff300712fc5bfefd01690cb1fa12fb1dfc700602017b028e02f70ca4fb19 35076 0 35076	Ни одного духа… Странно.
+cue f9ecfe2d0657fe73ff1303300ceef9acfc09fcb1062f014e02bc02260e79f90c 14927 0 14927	Тут одна девушка…
+cue f9eefd0f0817fbd6ff5800de0d65f99efcf2fc9d08a3febd02ab03630e24f9a3 42118 0 42118	Потому что ты молчал, когда надо было\nговорить.
+cue f9f2fcd5073cfcffffa200430c30fa6efdb9fbc806e30063028a02620deff9c2 138361 0 106626	Чудесная девушка! Два часа чесала мне за\nушами. Тебе бы идеально подошла. Вот только
+cue f9f2fcd5073cfcffffa200430c30fa6efdb9fbc806e30063028a02620deff9c2 138361 106626 138361	она считает тебя идиотом.
+cue f9fafccc08eefc3700c2039b0d7ff98efe82ff6e09e5fd50043f02d40db5fa1d 64820 0 64820	Ни от одного твоего слова мне не стало легче,\nГарри. Я ухожу.
+cue f9fbfefc0603fbe3005102fe0c13fab8fdf4fe5c08e0fd1d0383032e0d20fa98 25289 0 25289	Ни при чём. Просто интересно.
+cue f9fefe1e087cfb77ff9dfdf30c8ef9d7fc43fd8206ed000d0312ff990ce8fac3 79671 0 79671	Ты как пиявка с наших болот. Только и умеешь,\nчто сосать.
+cue fa03fdd103b6ffaefd14fa390af0fb7afbf2fc97068f00680099fada0d0afa8e 26619 0 26619	Да, господин.
+cue fa04fe5e0984fbe70277fce00d7af96cfc9bfe160950fe120377028e0e7df94d 41975 0 41975	Ищу дикие орхидеи.
+cue fa08fc0c076afc3c00a201350baafae6fda7fba807afff53039802a70cfffab3 75924 0 75924	Если ищешь своих, я вроде видел кого-то к\nвостоку отсюда.
+cue fa08fc870622ff5c00c902310d35f9a6fdc5ff1208bffe6402ec03430dc2f9e1 8606 0 8606	Сойдёт.
+cue fa08fdd50717fd3200ba03440ce4f9f2fe5aff230922fdda03c2034f0e12f99d 78528 0 78528	Эй, если думаешь, что на меня подействует\nобраз загадочной незнакомки, забудь!
+cue fa0dfb260785fb2d0085fc750bf0f9dcfd3bfa57069cffba032efe7c0bd2fbaf 91428 0 84546	Не кипятитесь! Вышла полная неразбериха, но\nтеперь всё будет хорошо — мы заперли его в
+cue fa0dfb260785fb2d0085fc750bf0f9dcfd3bfa57069cffba032efe7c0bd2fbaf 91428 84546 91428	клетке.
+cue fa10fd3c073dfd1b005affb50bf6fa65fda0fba5066500d502e9021a0d95fa18 302803 0 129522	Для начала, два племени и наёмники Сент-Клера\nготовы поубивать друг друга.
+cue fa10fd3c073dfd1b005affb50bf6fa65fda0fba5066500d502e9021a0d95fa18 302803 129522 243292	А Пуска, проводник Сент-Клера? Мне так жутко\nбыло только однажды,
+cue fa10fd3c073dfd1b005affb50bf6fa65fda0fba5066500d502e9021a0d95fa18 302803 243292 302803	когда я проснулся весь в личинках.
+cue fa12fc9d0817fc0eff1003160e1ef902fdfafce80a96fcb303c6023f0e42f98b 36040 0 36040	Если я поймаю тебе бабочек, ты пойдёшь домой?
+cue fa13fca4083dfbf50043002a0ca0f9edfd63fb6a0755fff7034002ab0dc0f9f2 147643 0 95400	Ты будешь слушать эту любительницу бабочек,\nкоторая проклинает ягуаров? Или поможешь
+cue fa13fca4083dfbf50043002a0ca0f9edfd63fb6a0755fff7034002ab0dc0f9f2 147643 95400 147643	Николь? Она пропала, ты нужен ей прямо\nсейчас!
+cue fa14fe8106fcfedcff8bfe8e0cbcfa26fc9cfbb80793ffe60206022a0ddbf9da 36750 0 36750	Эльдорадо? Это же миф.
+cue fa14ff8305e5ff4efef4028d0b93fb01fabbfd2106f90062025003e60c18fb8c 16710 0 16710	Это неправильно.
+cue fa15fd7807defbce012500a10d49f97cfdf0fe37097ffd6303f802470d7ffa3a 205595 0 112434	Увы, дела плохи. Мы нашли эти развалины, и\nЛич взлетел на гирокоптере.
+cue fa15fd7807defbce012500a10d49f97cfdf0fe37097ffd6303f802470d7ffa3a 205595 112434 205595	Застрял на дереве. Я сломал руку, а "Гизмо"\nзастрял здесь.
+cue fa15ffae05710018fae3fc2f0d92f90afba4ff0b0b22fb7cfdd3fbea0e57f8f7 12672 0 12672	Ах ты...
+cue fa16ff3e098efc74ff4e03140df9f8effc56fe360a14fd4e029e03f50e36f976 11790 0 11790	Что случилось?
+cue fa1cfc650825fac702f000d00af8fbbdff3ffe210abefa7e056b01910d3dfa5e 60582 0 60582	Нет, я кот! А, кажется, понимаю, к чему ты\nклонишь.
+cue fa1cfe4508b2fbee0122030608acfe45fb8dfc520ce5f97d042603510cdffaeb 57850 0 57850	Это… Это мой папа!
+cue fa1efe48035d02b5ff38fff30cf4f957fa87fb5d0770ffc30298fe810da0f9d7 8713 0 8713	Прекрати!
+cue fa1efe960638ffa60159fcc50cb5f9ebfbd3fbd3075c001102a801f10e01f9ad 103430 0 103430	Вообще-то так никто не говорит. Мало кто\nвстречал гигантских ягуаров-демонов.
+cue fa23fc6607d6fb3a010400e00c34fa75fd26fb5c088dfdbe043202970ceffac4 120103 0 110656	Слушай, Гарри Некоторые Зовут Меня Гарри\nПитфолл, тебе лучше с ним не встречаться.
+cue fa23fc6607d6fb3a010400e00c34fa75fd26fb5c088dfdbe043202970ceffac4 120103 110656 120103	Поверь.
+cue fa24fc7509d5fb6d021801db0e39f8f6fdb0fc8b0bc7faf7048a03110d02fac9 86415 0 86415	Нет, я пойду. Помнишь духов зверей? Жди\nздесь.
+cue fa26fe70089ffa2100c000d50d0ff9a0fdcffcfb0918fd2503ac03020ca9fb07 120747 0 120747	Столько шансов остаться в живых! А теперь\nтебе остаётся только умереть!
+cue fa28fef70886fbd6000802630d5af96cfaa3fbdc0929fdad0394037b0df6f9cd 25320 0 25320	Ты нарочно это сделал!
+cue fa2cfe7207c4faafffc601df0b21fb58fd24fd3f0addf9d503ba02a40caffad8 43040 0 43040	Это тебе за Египет!
+cue fa2dff0608a1f9fd0167ffda09a5fcf3fd0cfdab0b8ff9cb050300e70c1efb5b 26281 0 26281	Вот тебе!
+cue fa2eff5e06a8fb9c013100b10aaafc3ffce5fe4c08effc42040e028f0d29fa87 100125 0 100125	Ты принёс реликвии! Теперь мы откроем врата!\nИ я смогу спасти свой народ.
+cue fa2ffd540953fb0a0308fda00d93f949fee2fe480a26fcc6040e020f0dcdf9fb 120506 0 120506	Я цел. Проверь Биттенбиндера. И не слушай его\nбайки о снятии гирокоптеров с деревьев.
+cue fa2ffdbf080efbd700af000d0cb9fa32fde0fcf207cfff4303a501a00dd9f9e6 75133 0 75133	Пожалуйста, сними меня, красавчик, чтобы я\nтебя убила.
+cue fa2fff80067bfcb2ff48ff890b7cfaebfb64fc6306010102020302620c67fb52 100311 0 100311	Ждал исполнения пророчества, чтобы вернуться\nв прошлое и завершить начатое.
+cue fa30febd0734fc0e00f601100c79fa49fdb9fe48085ffe9402f103990d9dfa1d 96729 0 82757	Все погибли. Но перед этим меня успели\nотправить в будущее, чтобы я исполнила
+cue fa30febd0734fc0e00f601100c79fa49fdb9fe48085ffe9402f103990d9dfa1d 96729 82757 96729	замысел отца.
+cue fa31fd24077cfc14ff87017f0c4ffa64fe09fb94077bff95031402620df1f9c8 304115 0 116020	Да не связки! Магия! Разве не видно, что я из\nтех храбрых ягуаров,
+cue fa31fd24077cfc14ff87017f0c4ffa64fe09fb94077bff95031402620df1f9c8 304115 116020 200399	которые заступаются за слабых, защищают\nневинных
+cue fa31fd24077cfc14ff87017f0c4ffa64fe09fb94077bff95031402620df1f9c8 304115 200399 304115	и которых могучий мудрый колдун за это\nнаделяет даром речи?
+cue fa35ffb408f7fb9dff0700020d87f95efae2fd150a12fca6030f006a0d81fa44 20619 0 20619	Нужен свет.
+cue fa36ff050763fd3f006301660ce5fa14fc81fc8b085bfefc031403270e16f9b4 51482 0 51482	…суждено помочь вернуть реликвии в Эльдорадо.
+cue fa36ff5d06b5fc1a001302fc0b26fbf0fd10fd84095afc0d03ac03490e20f997 101902 0 101902	Сила реликвий позволит моему отцу перенести\nЭльдорадо в его собственное прошлое.
+cue fa37ff0905d6fc220070028d0a0cfc85fcc1fda40956fb06041402c50d12fa83 53033 0 53033	Болван! За что я тебе плачу?
+cue fa3dfe6c0723fc180014023e0cfdf9bffda0fdee094dfd8203ab02c40df8f9c2 93465 0 93465	Нет! Сент-Клер заставил его сражаться. Он не\nхочет иметь с этим ничего общего.
+cue fa3ffe7005dffff7ff2e024f0cb2fa1dfceafd19057c0240028d033f0e57f957 115469 0 115469	Да? Тогда где же он? Зачем рисковал жизнью,\nесли прежде всего должен был думать о семье?
+cue fa3ffee907fefb210054018b0cd4f9c1fceffdda0a91fb13048e018e0d59fa35 76501 0 76501	Именно! Я здесь меньше суток, а уже мастер!
+cue fa46fc2308acfb6002fa00e20cb5fa57ff3efde8099bfd0905ca012f0d68fa5f 152292 0 152292	Мне? Одиноко? Мне, царю джунглей, графу\nбанановых пальм и герцогу всех манго?
+cue fa48f9fb07f1fb84fff4fbd90cc2f977fd71f9d30947fc7a02fafe350c0bfb89 38215 0 38215	Ах, чёртовы комары!
+cue fa48fd830b94faa302c102c10e75f8e7fd42fcba0bb2fb9b054d02670e41f998 46681 0 46681	Конечно, я тот самый! А кто именно?
+cue fa51faa4090bfa040045fdf80bc6faecfd74fa04098cfc09042affc90d28fa7a 109734 0 85592	Босс, не выходите из себя! Он ничего не\nсоображает. Мы ещё доберёмся до него в
+cue fa51faa4090bfa040045fdf80bc6faecfd74fa04098cfc09042affc90d28fa7a 109734 85592 109734	камере, не волнуйтесь.
+cue fa51fdf903a0025dff76019d0bf3fab1fdb3fbe90564024503abfde20e35f986 108533 0 108533	Он выбрал свою судьбу. Вы — свою. А я выбираю\nмою. Я найду Николь.
+cue fa51ff910752fb32008d02dd0ca9f9e7fc7dff170acffa8004ac02020cdefab8 18685 0 18685	Гарри, это ты?
+cue fa54ff08062efbdb0001016e0c25fa49fd37fd9c07c3feeb02a403e00c64fb3f 55691 0 55691	В пророчествах не было ни слова о коте.
+cue fa54ff6f0991fb6b023f017a0df0f8effdb001270b4dfb8b05b001400e65f94a 50228 0 50228	Да ты и в буйвола в упор не попадёшь!
+cue fa56ff7e0b73f9bb00c7fe220d82f982fb78fce00be7fa70043400460e27f985 13930 0 13930	Берегись!
+cue fa58fd3d07e3fc4d01e0032d0cf4fa4e019efde50b03fb48050a028a0c5dfb73 124196 0 124196	Бедный Кевин. Бедная Николь. Это моя вина. Я\nподвёл Кевина.
+cue fa58fda308a1fa83ff8effae0c24faa4fda4fc350808fe7902d401e50d71fa46 40222 0 40222	Ещё один вопрос — убью.
+cue fa58ff1f0604feba0070045e0d2ff95afd01ff81085dfeba032d03fa0c80fb35 44455 0 44455	Ложь. Это всё ложь Пуски.
+cue fa5bfd3203c10202ff25ff890bd0fabcfd8efb5806ef006c031ffe480df9f9be 92803 0 92803	Просто случайно наткнулся. Как и на тебя,\nсовершенно случайно.
+cue fa5bfefa06c8fc63005a028a0cfdf9b9fc70fd910902fda303e003050d56fa67 249773 0 123451	Верь мне. И Пуске. План Микай — самоубийство.\nСилы реликвий хватит, чтобы Храм времени
+cue fa5bfefa06c8fc63005a028a0cfdf9b9fc70fd910902fda303e003050d56fa67 249773 123451 249773	перенёс Микай в прошлое. Но отправить весь\nЭльдорадо на тысячу лет назад им не под силу.
+cue fa5cfd2d09ccfad40207fe800cddfa28fe59fcdd091dfe0f034e03260dcafa01 126976 0 109258	В прошлом году мы посвятили двенадцать\nчеловек. Двое выжили. Тебе не о чем
+cue fa5cfd2d09ccfad40207fe800cddfa28fe59fcdd091dfe0f034e03260dcafa01 126976 109258 126976	волноваться.
+cue fa5cfe0406c7fb78ffed017b0ca4fa07fdedfd340827feb6031402a20d5dfa64 113384 0 113384	И это не так уж плохо. Тебе, например, должно\nбыть стыдно, что Лич всё ещё на дереве!
+cue fa5eff310709fd84ffc902430c69fa4dfc12fda4091dfdb802c902f00e6ff953 26440 0 26440	На дереве женщина застряла!
+cue fa61fe2f06d4fe5affbd014c0ce3f9f8fcddfc0707e3ff4e038dff1a0ddbf9d9 59143 0 59143	Просто хотел увидеть, работает ли эта штука и\nумеешь ли ты летать.
+cue fa63fddd0850fc6d005e01fa0d35f99dfdf1fcde082dff4b039403430d74fa4a 248782 0 101308	Был его проводником. Пару месяцев назад он\nприехал сюда, а я был слишком занят.
+cue fa63fddd0850fc6d005e01fa0d35f99dfdf1fcde082dff4b039403430d74fa4a 248782 101308 182098	По крайней мере, так я себя утешаю. С тех пор\nот него ни слова.
+cue fa63fddd0850fc6d005e01fa0d35f99dfdf1fcde082dff4b039403430d74fa4a 248782 182098 248782	Когда его дочь Николь попросила помочь с\nпоисками...
+cue fa63fe8d06b1fd7e0010029c0cf7f9c9feaafeb205e401c402b903810d6cfa3c 52088 0 52088	Послушай, если он жив, я его найду.
+cue fa63febf05f0fc5eff89031a0c77fa17fd1efd50087cfda302f903a40c85fb21 106777 0 99736	А Пуска с помощью реликвий сможет дать отпор\nиспанцам. Они дадут ему силу спасти свой
+cue fa63febf05f0fc5eff89031a0c77fa17fd1efd50087cfda302f903a40c85fb21 106777 99736 106777	народ.
+cue fa65fbda0747fd1fff7f02610caffa3eff67fc5c0804ff62037702180dbdfa07 68164 0 68164	Может, его магия поможет мне найти пропавших\nлюдей?
+cue fa6afeae087ffb7f003501c60d2df997fcfafca809d7fce603bd02f70cdbfae2 202046 0 89962	Биттенбиндер. Бернард Биттенбиндер. Доктор\nнаук, если точнее.
+cue fa6afeae087ffb7f003501c60d2df997fcfafca809d7fce603bd02f70cdbfae2 202046 89962 202046	Решил познакомиться. На этом рейсе в Южную\nАмерику только вы и моя группа...
+cue fa6bfc5e077efbe2016f00a90c8cfa6efe30fbc3087afe890364031d0d9efa2a 79291 0 79291	Да с тех пор, как я заговорил, они меня как\nбога почитают!
+cue fa6d00d307d7fb4e00ddfc0e0b65fb77fe0c01cf074dffaf023a03f40d89fa34 37012 0 37012	Пуска. Он всё мне рассказал.
+cue fa6dfbf1078efd39000201070c9bfa28fd6dfaa30835ff27031f03880dd5f9e0 75326 0 75326	Вечно вы, люди, мусорите. Никогда за собой не\nубираете.
+cue fa6efd2e089bfb1b025501ae0b0bfc1cff4701100b17fa9c056201850e52f972 38905 0 38905	Что случилось?
+cue fa6ffccb0602fe55023dfc880c8efa4fff2cfffb0755ffd0059bfb1e0ddaf9e9 23129 0 23129	Пуска пытался меня убить.
+cue fa6ffe9c05b9fd89ff12029b0c68fa1afd30fd5706dc0066024302f00d49fa72 37081 0 37081	Читать легко. Как-нибудь научу.
+cue fa6ffec60572fb6d00c701d50cebf9d6fdbc003b0808fef90345039d0ceafac9 54200 0 54200	Николь, Пуска убил твоего отца.
+cue fa6fff5609fafb5b009905970e1af8e4fc9bfdd60b5efb8e049e022d0e47f981 31910 0 31910	Я подумала, тебе понадобится моя моральная\nподдержка.
+cue fa71fecb07aafbadffe202930cfaf941fbc6fc990975fcea03f802260c5cfb33 29723 0 29723	Сбей леса!
+cue fa7501090796fced011301690dadf97bfcee009309bafd99030903860e86f949 44471 0 44471	Тут что, вечеринка? А меня позвать забыли?
+cue fa77ffab0614fe9ffe1e005a0cc3f977faacfc400819feb90187ffba0d47fa1a 15214 0 15214	Прекрати!
+cue fa79fdad07aafb9b00e4fd5f07d9ff16fdfcff0e0b4afa3c02f501580c38fb5a 48949 0 48949	Где реликвия? Она должна быть здесь.
+cue fa7a008506aefc89012a040c0cc7fa34fef5010b0993fd2203c503880da3fa26 45035 0 45035	Чтобы чего-то хотеть, причина не нужна.
+cue fa7bfd4208bcfaef0415fe6e0c3afa9eff20fd730aabfaea057401060bd4fbe8 15300 0 15300	Ты говоришь!
+cue fa7dfe4206eefccc002a02c50beafaa9ff56fd5c07abff6c036a031a0c5ffb5a 90863 0 90863	Пуска тоже так думал. Он выступил против\nотца, и его изгнали из Эльдорадо.
+cue fa7e006b0352021d00bbfd640a6cfc2efcc4ffd3067600e50413fb400cc8faf7 50740 0 50740	Там мой народ проживёт свой век в мире.
+cue fa81fce808b8fc2d025901f90da8f964ff3afc630a85fc610500025f0db4fa17 83573 0 83573	Ты его подвёл. От слова «подвёл» мне самому\nтоскливо. Я пошёл. Поищу чего-нибудь ободря…
+cue fa81fe19099ffae000b900a20d9ff929fdc1fd430b90fa9b042202030dd1f9e1 32046 0 32046	Можешь перестать так говорить?
+cue fa82001305c2fc19fed3018b0991fd4cfaf8fcf606e4ff0c0290030b0c73fb36 89590 0 89590	Да! Меня отправили в это время, чтобы собрать\nих и вернуться домой.
+cue fa83fe1e05bbff53fe9202a00bf9fab2fd3bfca0063e0126022a01770d54fa66 67084 0 67084	Наверное, Пуска так же поступил с отцом\nНиколь, когда понял, что это не тот человек.
+cue fa85fe1208c7fb29006b03e70d39f9d1fe7a005c0a85fc1b043102a10d69fa59 24559 0 24559	А это тут при чём?
+cue fa87fe020887fae900bd00690da9f927fdacfd540a05fcb503c601ae0da0fa09 52531 0 52531	То ли дело застревать на деревьях.
+cue fa88feeb02670200ff6600a30928fd4dfcf5ff09050e01e50194fe9e0c31fb64 8632 0 8632	Уф!
+cue fa89ffe60719fd2a002202db0bb6fae0fedafced07f4ff1702fa03bc0c63fb51 59574 0 59574	Похоже на ключ. Где ты это нашёл?
+cue fa8bffce0642fea301aa01710c97fa70fd5aff2707000076033703560df1f9cd 53597 0 53597	Если я тебе это дам, ты уйдёшь?
+cue fa8cfacf0858fced01ff044d0d46f9fa02aafced0970fe06054502460d71fa70 41639 0 41639	М-м, туко.
+cue fa8dff3b0692fbf000e1005006b70067fdacfeee0b2ef9db0362022d0bfdfb96 115119 0 115119	Ох! Тут точно нужен плот. Может, найду его и\nвернусь.
+cue fa8e00de0739fdaffe3002d60d02fa2cfac1fe4b08a5febb02a303220e82f952 27109 0 27109	Тогда тебе, пожалуй, пригодится вот это.
+cue fa90ff110841fc7400c6032c0d11f9cffd8bfe2d0968fd96042602fc0d9cfa2a 118205 0 118205	Я отправлюсь с ним в прошлое. Всего на\nнесколько месяцев. Найду папу и спасу его.
+cue fa9500140724fd9dfe5900030c43faa2fad0fcbb0904fdba026c00ad0de1f9eb 17726 0 17726	Нужен свет.
+cue fa97fd7d02550375ff15fe2c0cb3f9cdfd48fa6d078dff6b00d901af0e02f98c 10912 0 10912	Хватит!
+cue fa9bffce05bffd87ffa202a60b2cfb40fcc1fe3906a50077029403900d41fa75 67935 0 67935	В этих храмах отец спрятал реликвии, которые\nсейчас у тебя.
+cue faabff6f088ffbf90205004e0d10f9f2fd89fca809c9fd3703ff02a20df4f9d5 176204 0 123893	Наши воины за стенами деревни тебя не тронут.\nНо есть и мятежники. Они нам не подчиняются.
+cue faabff6f088ffbf90205004e0d10f9f2fd89fca809c9fd3703ff02a20df4f9d5 176204 123893 176204	Избегай их, они попытаются тебя убить.
+cue faacfe910630fbf2011c017f0badfa31ff43fd1c07fcfd150416020e0b56fbff 48763 0 48763	Вуаля!
+cue faadfd80096ffabc037afb610c74fa49fef3fd9709a9fc8f04c4ffb70cb9fae9 37225 0 37225	О, только посмотри! Ну, поехали!
+cue faadfe4b08e5fab5fd6ffab40c5dfa19fc02fca80b0cfa130105fe070d3efa2a 10144 0 10144	Ой!
+cue faaefe590536ff24ff88029d0ac8fbfaff74fcd10615014901ed04660d62fa5b 51642 0 51642	Но мой отец, король, решил сражаться.
+cue faaffd8b036402380007ffbb0b20fb78fd4cfabb058901f904cafcac0e23f987 89574 0 89574	Просто попади в беду. Я приду и спасу тебя.\nКак и в этот раз.
+cue fab1ff44056afe7dfe58fe260b35fa75fb4afb7605b80139011801240cf2fa9f 37396 0 37396	Прямо как в старые добрые времена.
+cue fab2ff2f07c1fb0b00af02220cfff9b2fe38fd120a3bfb9e045202570db7f9f0 154997 0 91732	Ты прекрасно знаешь, я застрял лишь потому,\nчто забыл дома
+cue fab2ff2f07c1fb0b00af02220cfff9b2fe38fd120a3bfb9e045202570db7f9f0 154997 91732 154997	пружинный гирокоптерный деревосниматель!
+cue fab3fedb08fbfa55010cff7c0cedf9b6fd6afcb00b5efa1a03e3026d0d78fa21 119998 0 119998	Блестяще! Напиши статью в журнал Общества\nлюбителей застревать на деревьях!
+cue fab4fe92093afa8c01df00290c26fae6fe24fd1f0b0ffaca051a01980df5f9c2 269536 0 144394	Ты прошёл обряд посвящения и, судя по всему,\nне погиб! Теперь можешь участвовать в древних
+cue fab4fe92093afa8c01df00290c26fae6fe24fd1f0b0ffaca051a01980df5f9c2 269536 144394 269536	играх на ловкость и свободно ходить по нашим\nземлям. Мой народ тебя не тронет.
+cue fab9fc790a08facfffdd02ea0dd1f92e0005fbbc0b2ffba5045102080de0f9e5 50989 0 50989	Как отличить их от твоих воинов?
+cue fabbfec50961fafa06a4fd860cbefa5affbf02990b90fa9b0786ff7a0e2bf99a 44551 0 44551	Снимай меня, когда тебе удобно!
+cue fabffedd07e3fb820113fdb00abffc39fe7c006706fbffbf035400ef0d66fa48 51163 0 51163	Тебе когда-нибудь казалось, что твоё место в\nдругом времени?
+cue fac0fa9e0973fa430338ff9c0dbff93dfefefc670be5fa4e072ffcf30dd4f9de 11960 0 11960	Темно.
+cue fac0ffa40872fb00024cffab0c8ffa34fddc00620b07fa78046f02060daff9e7 59773 0 59773	Что, Сент-Клер? Сам со мной не справишься?
+cue fac9fee2055a0050ff8cfd660cdbf99cfce9fba507ffff380164023d0dfef9ac 19818 0 19818	Это пока опытный образец.
+cue facafa860811fafcff2d00020c76fa21fe51fab40860fdad03fb00c20d47fa55 49064 0 49064	Не стоит благодарности. Работа такая.
+cue facbfeea070dfca90122ffda0b21fb5afec3fb4106a3005402a103370b15fca6 47979 0 47979	Испанцы готовились вторгнуться на нашу землю.
+cue faceff7e040401b9ff9c00b70aebfb9efd72fc0c065900fd027c00400d24faa4 119427 0 119427	А Пуска случайно не сказал, что пятьсот лет\nназад собирался выдать мой народ испанцам?
+cue fad1008205eefb88ff82ffec06fafffafbc6fdf209e4fb07029102c30b6efc18 59583 0 59583	Моё время ещё впереди. И всё же оно в\nпрошлом.
+cue fad2fc6902ca01ee0171fc0b0ac1fb98fe3bfd1b0671008e0542fb970d2bfa88 40008 0 40008	Тогда зачем спрашиваешь? Странный ты.
+cue fad3fcb6085dfc5a031b03160dcdf97bffbcff9b0a8efc9f0584021f0e3ef999 38517 0 38517	Хм… Хлипкая штука.
+cue fad6fecb028602e1ff25004a0b8cfaa1fd20fc05067100d202bdfda20d9dfa19 144542 0 121139	Послушай, не суди по внешности. Она ужасно\nскучает по отцу. Когда он пропал, она просто…
+cue fad6fecb028602e1ff25004a0b8cfaa1fd20fc05067100d202bdfda20d9dfa19 144542 121139 144542	зарылась в книги.
+cue fadbff1c090afb11003303560da4f98afebd004f0b1dfada045802e40bb8fc0e 32985 0 32985	Её отец мёртв.
+cue fadcfe330a4bfa8d0388fc080db3f93efe95fdac0ab2fc32048101040dc7f9fb 63887 0 63887	Работает. И я умею. И она может. И я буду.
+cue fae2fcd5083ffb37fef7019c0d19f997fcd3fa6c085bfe2d0338fe560c58fb3f 8917 0 8917	Есть!
+cue fae3fbd3088dfc0f02fafafb0db1f977ff10005109a0fd9a030201a90e60f96e 19605 0 19605	И всё из книг?
+cue fae5febc0866fca0014a033e0db5f977ff27fd100a35fd0704df02470e5df96f 86634 0 86634	Я прочла все книги об этих джунглях. Я знаю\nих в сто раз лучше тебя.
+cue faedff22033e029c00aafc810be1fad4fe27fed106a800d00544fb420e09f999 58500 0 58500	Это исследование не публиковали. Кто вы?
+cue faeffd5505fefe75006901af0cdefa4efed7fb2207430037032202c40ec5f906 51530 0 51530	Ничего. Просто хотел узнать, нужна ли тебе\nпомощь.
+cue faf3005407e7fb9dfffc01fe0a5efcb7fceafe57092dfce90412024f0d12fa9d 85428 0 85428	Спасибо. Я принцесса, но принца ещё ни разу\nне встречала. До сих пор.
+cue faf3ffb60877fb75000003e80d00f97efd1bfdea0b4cfa46045902110a9cfcf2 10629 0 10629	Пуска!
+cue faf800460617fe65ff0602840d3ff9f7faeafcf00760001002b7ff160eb4f916 34184 0 34184	Думаешь, я как все?
+cue fafcfe85092bfc0f02c501aa0e16f8f5ffddfdd40baefb29055401e10d8afa42 62915 0 62915	Так меня называл папа. Мы с тобой не\nнастолько близки.
+cue fafeffbd0856fb7701b5fd5b0c2bfaa7fd66fd580770ff92034601bd0d6bfa54 173159 0 106460	Вообще-то никто точно не знает. Одни думают,\nчто это смесь магии и зла. Но это лишь
+cue fafeffbd0856fb7701b5fd5b0c2bfaa7fd66fd580770ff92034601bd0d6bfa54 173159 106460 173159	догадки. Может, они слишком долго смотрят на\nсолнце.
+cue fb01fb6d0757fc3e0056fd620d6bf8edfd78fc570b58f9f6032dfd6c0cadfae8 9556 0 9556	Ай!
+cue fb03fcb4037102ccff52003b0c40fa96feb3faf9076bfffa03c7fd7a0dcaf9ef 22854 0 22854	Уже действует, да?
+cue fb04fdb505cdfefdfe74fa7d0ca2fa39fc57fb4108dcfe190145fbd90e2af996 31309 0 31309	Давненько я этим не занимался.
+cue fb07fbda021401a20099fae607e5fe12fdeffbba042f02cf0458fb8e0a46fd52 9815 0 9815	Лич!
+cue fb0bfeec0797fc55039602000c66fa9f017300d70a63fb55058d01cd0eadf90e 66260 0 66260	Что с ним случилось?
+cue fb0ffd42089cfa9e0173009309dafd7fffa0fba10a02fbc5047702480dddf9ca 82645 0 82645	Я? Острая наблюдательность в сочетании со\nзвериным чутьём…
+cue fb11000108c3fbb1006904680b38fc37ffa0fff30b0bfb3003a703490e5ef972 17456 0 17456	Он не был непутёвым.
+cue fb11fe9d0896fb66003703920dadf957ff2cfdd50a9afc12049c02c20d52fa77 80611 0 80611	И я до вчерашнего дня. Пока не встретил...
+cue fb11fe9f07f2fb8c01a000ba0d29f9a7ff0cfd4809a7fd0703b503250d22fa9e 212396 0 75326	Книга, без которой не обойдётся ни один\nискатель приключений.
+cue fb11fe9f07f2fb8c01a000ba0d29f9a7ff0cfd4809a7fd0703b503250d22fa9e 212396 75326 165471	При крушении часть страниц разлетелась по\nджунглям, но удар снизу уцелел.
+cue fb11fe9f07f2fb8c01a000ba0d29f9a7ff0cfd4809a7fd0703b503250d22fa9e 212396 165471 212396	Этот приём поможет освободить "Гизмо".
+cue fb16ff3b079bfd4a01fc02660d1bf9c80050fe1b08b7fea7046602b70e5df969 85315 0 85315	Не-а. Я не остановлюсь, пока не попаду в\nхрам. Думаешь, поспеешь за мной?
+cue fb18fc6d0628feb2fea8fd3a0cdafa16fc93fa790605014e00b0fb930e6af962 15258 0 15258	Ты умеешь это читать?
+cue fb27fd6605b3fff0001f01250c01faaaff20fa91060d016c03e7ff300e36f978 164493 0 133161	Ну, только про воровство, проклятие и всё\nостальное. Но это мелкие недостатки. На них
+cue fb27fd6605b3fff0001f01250c01faaaff20fa91060d016c03e7ff300e36f978 164493 133161 164493	легко закрыть глаза.
+cue fb29fd06093cfa2b0125fd470bd6fab0fe25fbce0b23fa01030e021a0cf5faa1 42958 0 42958	Да начнётся обряд посвящения!
+cue fb2cfd37035a01e70183fcab0af6fbadff1f0057073a0016055cfb9a0d6efa4a 25352 0 25352	Что ты всё про убийства?
+cue fb2eff1c09ecfaed033afbda0d32f9a7000d017e0978fd7604d801370da3fa1a 89012 0 89012	Освободи Лича с гирокоптером. Думаю,\nдостаточно попасть в мишень на крыле.
+cue fb2eff780820fc0e012003810d53f9aeffb0fe6409f0fcd704a002910db6fa13 117251 0 107272	Я иду по его следу. Думаю, в храме к востоку\nотсюда есть ещё подсказки, но мне туда не
+cue fb2eff780820fc0e012003810d53f9aeffb0fe6409f0fcd704a002910db6fa13 117251 107272 117251	попасть.
+cue fb2fff0d08cffb7102f400260cf7fa49ffa9ff390acffbc1048202990d3ffa90 19371 0 19371	Чувства вины.
+cue fb3201190648fbd6015901490a36fcc8fdb0018509c4fb30043302aa0cdefac5 27048 0 27048	Тебе ещё не надоело?
+cue fb37ff53080bfbcc021602ca0cd1fa57ffa0ff360afefb2804db025b0e09f9b9 48029 0 48029	Пожалуйста, сними меня, красавчик!
+cue fb39fd8508b3fab801ff03140d35f9f900e2fe300a03fc7e056901f60e1ef9ad 199358 0 136656	Прежде чем ты войдёшь, я хотел спросить… Не\nнастаиваю, конечно, но, может, как-нибудь
+cue fb39fd8508b3fab801ff03140d35f9f900e2fe300a03fc7e056901f60e1ef9ad 199358 136656 199358	потом ты позволишь мне… ну… тебя убить?
+cue fb3bfb31060affa002a7fb3f0cccfa49ffeffd950b8bfa2f0599fa120addfcee 61895 0 61895	Да, конечно. А теперь открой ворота,\nпожалуйста.
+cue fb3dff5a0892fa33018700ab0d55f9b3fead00340a7bfb9804b600bd0e38f986 25594 0 25594	Помнишь тот случай, Гарри?
+cue fb3e008b096efb9000a402d80d3ff9b9fd74fe9e0b83fadb045402350c4efb69 47114 0 47114	Ты вновь доказал свою доблесть!
+cue fb42fc6209d7fae303e4fcf70d77f995ff3eff1c0a12fc9c052301c50bc2fc04 25236 0 25236	Ага, как обычно.
+cue fb51feb2052afb76009afcba0593011cfe86019c08affac2020e01b50b59fbf8 10847 0 10847	Будь осторожен.
+cue fb54fc80080afbe2018102cc0ab9fcad003afeea0c15f98e048b02c00e75f957 47901 0 47901	Хм, похоже на остатки костра.
+cue fb56002606e5fd190133022b0ca3fa9dfebbfea907b5ffa50385033c0ea7f92b 67031 0 67031	Отложишь свои фантазии? Я хочу изучить руины.
+cue fb57fba20a04fb0801d900e00d97f997ff88fd0f0a2afd270495021b0e09f9c7 61397 0 61397	Ну, нельзя же верить каждому пророчеству.
+cue fb59ff1a099cfa8601ba04180d85f979019efe900c46f9bb0625013f0dddf9dd 130191 0 72664	Я разобью лагерь здесь. Сможешь найти\nостальных?
+cue fb59ff1a099cfa8601ba04180d85f979019efe900c46f9bb0625013f0dddf9dd 130191 72664 130191	Поможешь, если они в беде? Возьмёшься?
+cue fb74ffcf08a3fb7c010201c90d75f964fe1efe020b43fabe04c601cc0d08fab1 72512 0 72512	Ладно. Я помогал другу, Кевину Маккалистеру.
+cue fb77ffca08a7fb62030dfef00c2bfae8ffc6010f09d2fc95058900a90e79f934 26920 0 26920	Смотри, куда целишься этой штукой.
+cue fb79fe8607effb9a02f8015d0c9efa3100cafd6109d3fc1b063600ab0c7ffb2e 199285 0 116873	О да! Кот вернулся, всех уделал! Кого\nпозовёшь? Квикло! Кого позовёшь? Кто тут
+cue fb79fe8607effb9a02f8015d0c9efa3100cafd6109d3fc1b063600ab0c7ffb2e 199285 116873 199285	папочка? Кто тут котик? Кто тут папочка? Кто\nтут котик?
+cue fb7a00cd07dafbd4001c015e0a38fcbbfd2ffdf40836fddb02da03330b1bfc98 19776 0 19776	Пожалуйста, не надо.
+cue fb8300bf08ddfba8006304a10cd4f9bcff12fe3d0b8dfa2604c502370baafbc3 19530 0 19530	Почти получилось!
+cue fb88fd99070bfe4f013d031e0be9fad4010efd3d073f0047037803a90d83fa34 15716 0 15716	Они были вместе?
+cue fb88fecb07bcfbdd009f04cf07bdff9fff8100ec0acffad30436029d0b73fc51 16487 0 16487	М-м…
+cue fb8bfd1d0889fb8502e2fe8b0cb5fa5e0018006407e4ff550483007a0dbafa10 20568 0 20568	Уже разобрался.
+cue fb8cfe2108c6fbd202d001410de5f95d001effec0ca6f9c904fa027d0c2bfb97 96423 0 96423	Что ж, повезло. С духом драться не придётся.\nНо здесь есть нужная мне реликвия.
+cue fb8ffd4108aafa3300f9fbc60caef9acfeb6fd1d0900fcf503a1fd400c84faed 17894 0 17894	Повезло!
+cue fb91004609a4fb4b0464fee10dfef8fbfff3052d0b1ffbdf04e502240e4bf986 23700 0 23700	Ты знаешь этого зверя?!
+cue fb96ff1e08defa670275007e0c3cfa87fecd00170b33fa1305e300960de3f9ac 96026 0 96026	Знаешь, я наконец понял, что от тебя было бы\nгораздо меньше хлопот, будь ты мёртв!
+cue fb97fc6708fafb510203fefc0cc3fa2fffb9fbb60804ff31034e02e30de1f9e2 43229 0 43229	Могу погнаться за кабаном и убить его!
+cue fb9b0000060efcdb0355014e0ca6f9b500ed01650975fbfc055601940b15fc78 44730 0 44730	Да хоть что!
+cue fb9efe990955fa61036afc580c64fa93ff24fe2b0b43fa6c0593ff810dc0f9f4 39030 0 39030	По красному сиянию глаз.
+cue fb9ffec908fef98e04e5fd150c2ff985004300e00adcf9ae05bb00960cbafa2d 21428 0 21428	Получай!
+cue fbac017d05e8fe6f002701210b56facbfcd1fe40067b00d4027703700c65fb36 41686 0 41686	Почти. Я надеялась ещё на парочку.
+cue fbad008607e3fbb701ddfc6b0c66fa2efd95fe88060301110329005d0c91fb17 34004 0 34004	Как он добыл последнюю реликвию?
+cue fbb3fed0089afa8902edfdcb0cdefa1bff3afd270bc4fa1a02dc03740d95fa22 83325 0 83325	Ты знал, что мы летим в джунгли! А там,\nзнаешь ли, полно деревьев!
+cue fbc4ffcd0856fad6014f02380cb0fa0cfed8fd310abafab9050a01c00d92fa04 277797 0 111451	Пусть лучше думает, что спаслась сама. Держи.\nНабери воды из пруда.
+cue fbc4ffcd0856fad6014f02380cb0fa0cfed8fd310abafab9050a01c00d92fa04 277797 111451 207931	Чистейшая вода, даже вкусная. Кажется, она\nещё и целебная.
+cue fbc4ffcd0856fad6014f02380cb0fa0cfed8fd310abafab9050a01c00d92fa04 277797 207931 277797	А тебе, я смотрю, подлечиться не помешает.
+cue fbcdff2007a8fbaa00bf02df0d07f9aeffb9fcc508f9fdb803f902f40d4dfa6b 149652 0 139563	А вот и мальчишка, которому жить надоело!\nНравится, как я тут всё обустроил? Давай,
+cue fbcdff2007a8fbaa00bf02df0d07f9aeffb9fcc508f9fdb803f902f40d4dfa6b 149652 139563 149652	дурак!
+cue fbd6fd870800fb4f005600540d65f9ddfe70fb770763fff5034b01cf0e81f94b 18299 0 18299	Только чтобы тебя защищать.
+cue fbd9ff61075ffbea0142024f0d67f957ff6fff1a09c2fccf046e02730cf5fac3 87056 0 87056	Очень смешно, Квикло. Ну же, говори! Говори,\nшерстяное чучело!
+cue fbddfe570587ffdf00fefb430c43fa4f0010004f07d9ff54047ffa730e14f99d 59479 0 59479	Хотя, с другой стороны, не стоит сбрасывать\nсо счетов и других рыбок.
+cue fbdffe290867fbc2023302200cc7fa510103fd150c0ff9df057c01a70d10fab5 288476 0 237064	Невероятно! Даже через пятьсот лет она\nумудряется меня мучить. Как она смеет! И это
+cue fbdffe290867fbc2023302200cc7fa510103fd150c0ff9df057c01a70d10fab5 288476 237064 288476	после того, как я…
+cue fbe4fc44035f01bd0132fc330b3dfadffecefb0d0765ff47054efb7c0d0efa4f 27254 0 27254	Ха! Случайное попадание!
+cue fbe7fe5608fdfaf202f6ff4d0cebfa0400d2fc6f0a96fba5048c01be0dadfa02 117031 0 117031	О твоей победе сложат легенды и будут\nрассказывать потомкам!
+cue fbe80016083efb650200000a0d3ef97afe83fd890957fd700416025b0dd6f9d7 74766 0 74766	Помоги остальным. Я справлюсь. Убедись, что\nНиколь в порядке.
+cue fbf0ffab085dfd2a022a041b0d3ef9d5ffba025709c4fd8705a701b40dd7f9fb 80190 0 80190	Мы же договорились. Ты мне бабочек, я иду\nдомой. Помнишь?
+cue fbf4007206e6fb2602a502100c06fa6cff72ffb709e1fafd05a501360d62fa1c 56554 0 56554	Пуска, чего прячешься? Убей его!
+cue fbfffb9606b5fd62008701fe0b6efa980206fabc064d0106032a03440cdafaca 84223 0 84223	Знаешь, в море полно рыбы, но тебе попалась\nотличная рыбка.
+cue fc0301c10941fc1d020203a40deaf90d016efcda0b3bfbac060001420ddaf9cf 46771 0 46771	Осторожно! Высоко падать!
+cue fc03ffdf07d9fafe00e702170cf6f9a6fee4fd5b0b16fa81048602190d41fa4d 92302 0 92302	Доктор и мистер Лич поехали искать остальных\nна танке "Гизмо-85".
+cue fc10fc150d0df97b031e02860ea6f8d00003ffc10db7f97106ee00440e76f958 21695 0 21695	А почему у них глаза горят красным?
+cue fc24fe850944fa9a03b6fcde0d66f97cffa9fe1f0b1afb2f045f01a00d6bfa46 62218 0 62218	Я же говорил, джунгли слишком густые для\nгирокоптера!
+cue fc26fd3f0814fbd501ea03510ddff94d01c4fd8e0abefc3d058001c30e2cf9a7 63159 0 63159	Какая мне разница, веришь ты или нет? Я иду в\nхрам.
+cue fc29fff60927f9ea01b2036f0c42fa4b016cfe860b08fa2e058901bb0cb5faea 30820 0 30820	Эй! Время идёт!
+cue fc3300440812fb2103b6ff890b60fb5a002a023a0b19fa1505d200c40c45fb5d 92192 0 92192	Гарри. Большинство зовёт меня Гарри Питфолл.
+cue fc3dfe9a0b54fa5c01c0034f0e55f8f0002400660d17f9ac055301fe0e3df97e 31950 0 31950	Мигом доставим бабочек!
+cue fc40fcc60a45facf028c017b0dd5f9630073fd410adcfc0f04fd02590d47fa85 30063 0 30063	Мне... спасать девушку?
+cue fc48ffa808aefaf00448fd5f0cbefa30002eff0c0929fd8d04f800a40d67fa5e 44168 0 44168	Я просто даю тебе почувствовать себя слишком\nуверенно.
+cue fc50007909fafa9a0482fdf90df1f92e00e4010c0b14fbc5054a01ac0da3fa27 46985 0 46985	Не могла же я дать тебе погибнуть. Как бы я\nслезла?
+cue fc51ff630927fab5024202070c28fae5ffd0ff1e0b4bfa8b057c017a0d82fa3a 30268 0 30268	По крайней мере, ты достойно сражался.
+cue fc54ffea08d9fb9b01f303460d5ef9b1007100530b32fb4104f202400e11f9b7 29575 0 29575	Спасибо, что снял меня оттуда.
+cue fc580073082bfc2e021501290d1cf9e7ff84ff330864fefe03e803020c73fb56 113350 0 113350	Вернись в лагерь. Сделаешь это ради меня? Я\nнайду здесь реликвию и приду к тебе, хорошо?
+cue fc58fcbd0a24fb1a053ffd290d33fa08023ffc7e09affda20550008b0ddaf9f6 163661 0 163661	Я всего-то хотел попасть в деревню, а они\nтолько и твердили: убить, убить, убить!
+cue fc58fcc808effbe100a6fc4a0d1df9e2fe84faad09fafce803b8fe560e26f995 29737 0 29737	Что-то тебя там шатает.
+cue fc5e00790a42fb870564fce90de1f92a002dfd9409f4fd7605da00930e42f985 28070 0 28070	Ты не знаешь, о чём говоришь.
+cue fc66ffb40800fbc90139faf20b02fbba008e0325073eff3e041bfeed0c38fb76 38720 0 38720	Ах, спасибо тебе! Спасибо!
+cue fc68ff2108a4fa200381002d0ba4fb0d00e5fe290ab4fa79059901180d2bfa7b 121466 0 121466	Зовут Крот. Я взрывник. Надо что-то взорвать\n— обращайся. Тебе ничего не надо взорвать?
+cue fc69ffb20a0bfb2f031402130df8f95702ddfe270ca9fa0104fa02a60dfff9cf 50086 0 50086	Я справлюсь. Не знаю такого слова\n«невозможно».
+cue fc6cffbf08effbb9021503110dc4f97c022ffced0af0fc0c051502830dd1fa05 143656 0 118551	Дикая орхидея по имени Кевин Маккалистер?\nБиттенбиндер всё рассказал. Ты ищешь своего
+cue fc6cffbf08effbb9021503110dc4f97c022ffced0af0fc0c051502830dd1fa05 143656 118551 143656	непутёвого папашу.
+cue fc7000760a24fa6c01b803af0ceef9e30051fe250cbaf91c060900f10cc3fad7 35599 0 35599	Вытащи нас отсюда, идиот! Сейчас же!
+cue fc740055084dfb1a016702750d3ef939ff98fd1b0a4efb8a0578014c0d3dfa44 61875 0 61875	Тогда иди по следам. А мне пора лететь!
+cue fc7cfe2007dffaf90324fe9b0ab6fc220073fc320a0dfb4a046801b00d83fa0a 78710 0 78710	О, здравствуй! Ты, должно быть, Гарри.\nХьюберт. Хьюберт Лич.
+cue fc81fd1e093cfa060238fea409a3fd8a0059fae00b97fa090503008d0dc0f9d5 72920 0 72920	Не сердитесь, босс. Мы не успели поймать его\nдо возвращения в лагерь.
+cue fc84003a0921fa9701e201c60c58faa600b6fc390b54fa9303fe03260d68fa5e 65030 0 65030	Порой до победы приходится много раз терпеть\nпоражение.
+cue fc8afef80879fc270265034d0d73f9b80210fe020a7dfc6905a601c30dc3fa0a 201341 0 142123	Ты вернул принцессу Микай в деревню и оказал\nнашему народу великую услугу. Отныне ты
+cue fc8afef80879fc270265034d0d73f9b80210fe020a7dfc6905a601c30dc3fa0a 201341 142123 201341	почётный член племени. Ди-о-ба-а-а!
+cue fc8b00de08bbfb7b012e05180b6efc18ffe703b409a4fc92061301680e2af9a8 14508 0 14508	М-м.
+cue fc92fa3a08dffa14039cfe720b6afb14ff75faba0aaafa840621ffb00bd1fbc1 49360 0 49360	Ха-ха, даже моя мамаша дерётся лучше!
+cue fc9300a609edfa48045efde20d90f93800fd03460c5df97406c7002b0d34fa6b 26441 0 26441	Ты не можешь бегать вечно!
+cue fcb20069094cfb11020401b20daaf924ffc3fe240aadfbe0059001320de6f9bd 136581 0 88058	Куда лучше "Гизмо-84"! Иди по следам, найдёшь\nих.
+cue fcb20069094cfb11020401b20daaf924ffc3fe240aadfbe0059001320de6f9bd 136581 88058 136581	Поможешь нам отыскать всех?
+cue fcb4006107e1fc7f01ba00a60dc5f949ff2b01eb0948fe10046602350e1df9a6 13307 0 13307	Как мне тебя найти?
+cue fcc4fc4b0966f966034bfda60c42faa3fffdfd5c0a6ffb3605f7ff100e2bf971 27430 0 27430	Ну и морока...
+cue fcc5fa8f0815fcce02f403500c9bfaad03aafd7c08effe3c059a01f50d64fa7b 54827 0 54827	М-м, туко.
+cue fcc9007d08a5fa8a010504380b53fc1900b3fe340a36fbe4054701cb0e8bf93d 34251 0 34251	Потому что войдёшь — убью.
+cue fccefef70a2bfa36027f02520c34fa820030fc1e0ce0f8f906f1ffe00ce2faa5 18812 0 18812	Вот так-то лучше.
+cue fcd4fe2706fffc3e025b01ed0c54faab0214fd6c09b1fbd504a8026f0e24f99c 175443 0 144289	Ты слышал Микай. Я проклят. Мне нет места ни\nсреди людей, ни среди зверей. Будешь в этих
+cue fcd4fe2706fffc3e025b01ed0c54faab0214fd6c09b1fbd504a8026f0e24f99c 175443 144289 175443	краях — заглядывай.
+cue fce002170b7bfa16084afb090daaf96f01f704cb0b4bfb6e0946fbdc0e7ff949 19363 0 19363	Ну когда же?!
+cue fce6fd6e09defa2901ecfe530ac1fc5c000ffb4c0af3fb06042801b20d8efa3b 12416 0 12416	Попался!
+cue fcf9006307e7fc2702f001ca0d50f94200aa001109e0fc9b057901800d15fa89 89315 0 89315	Ты жалок, Питфолл.
+cue fcfafed6035f01bb00c3fb070c15fab5000201a9074e000f03defbc00d51fa75 18507 0 18507	Из-за Лича?
+cue fcfe01890a05fbe7012002f10de4f920ff63005e0abcfc97043b02120e0ef99f 25338 0 25338	Боишься честного боя?
+cue fd03009107fafba102e401680d91f9340132fe0e0a9afb8b052502010d32fa78 52483 0 52483	Ты умеешь говорить! Ах ты маленький врун!
+cue fd14fb4f0872fc5501e6023b0b75fbca0187fe010d0ef98d044b03320a2cfd98 34103 0 34103	Бабочка. Ну конечно.
+cue fd1ffe8b086bfafb00db03fd0c36fb080270fc810a43fba704ce02420e3af989 25771 0 25771	Даже в гости нельзя?
+cue fd28011b0bfbfa0f045ffdc10e4af90200d8012b0a35fd45047c02120e72f96a 20293 0 20293	От чего меня защищать?
+cue fd2901530a69f9f1044601000c3efa86ff12feeb0bebf9c107adff840db8f9bf 23413 0 23413	Берегись, взрываю!
+cue fd32008d090ffb340490fc5c0da8f92f0143ff1e09edfcf0047101910d67fa48 45450 0 45450	Ладно, ладно. Он искал Эльдорадо.
+cue fd3400fc0a53faf801fc01ec0e4cf8e5006afdea0bb1fb7a045f02a30e4bf97e 25243 0 25243	Всё, кроме правды.
+cue fd3cff380a68fa5f067dfbc50b66fbe10217012b0c6df9ea06c4ffe90e48f97c 25811 0 25811	Нам очень нужен танк.
+cue fd5efd8507c6fe02021501460c36fb2f01befc9808b9fea105aafe540eb5f918 13150 0 13150	Никки, постой!
+cue fd64fec509effac0034900da0e0ef91b00c4007c0b56fb8e053701ec0d9ffa29 63925 0 63925	Ну да. Если тебе так одиноко, можешь немного\nпобыть со мной.
+cue fd6e00bf08e0f9ca044ffb0b0a46fba501b100e60a76f9f006d8fbe10cedfa0e 22420 0 22420	Привет, чудик!
+cue fd75feaf0bcbf98204cdff650e35f8dd00cbfe210bd5fac107aeff010db9fa0b 15503 0 15503	Молодец, Гарри.
+cue fd7d00b307d5faf5016f0361097efd6c012bfe590b3afa8a047702c10bd6fbe7 31381 0 31381	В гости придёшь — убью.
+cue fd8bfedf07c5fd7f0176039d0d97f98d01b6fc9f094cfe3a041d03740e72f956 54217 0 54217	Я был у твоей деревни. Кажется, там за тебя\nволнуются.
+cue fda603bb0a78fa9f047801840df7f91c0158053e0bb5fb0f047503350d8efa2e 16517 0 16517	Я знаю.
+cue fdaafeb6097bfb760430fcfe0d29fa29012f01370776fffa04eb007c0e2cf9b4 53632 0 53632	М-м, туко.
+cue fdbc02c00af3fae1049efdd00e5cf8e700ff04c30d51f9610751ff7d0d1ffab4 11864 0 11864	Папа научил.
+cue fdc9003309e4fa12022604a80cd0fa1800e8030d0ba2fa3d0652011c0dd4f9c5 60616 0 60616	Гарри Питфолл, ты победил!
+cue fdcf0051094dfaf7039200360df9f9020165fe610aecfbd7054301ae0ddef9df 80460 0 80460	Ещё страница из «Справочника героя». Поможет\nтебе стать героем. Или справочником.
+cue fddf02150689fc4f026501a20c66fa5b00edfd2b0827fe7103e703180c85fb41 47131 0 47131	Тронешь меня — мои люди тебя убьют.
+cue fde001ac0a5efb21048b01f50e35f91e01cb00a60c30facb07f8ff7a0dc5fa14 39504 0 39504	Ты ведь из группы Биттенбиндера?
+cue fdeafc480991fad40555fdbe0da1f98b012b00530abbfbdd048b026e0e95f934 74885 0 74885	Ну, не всем уютно в обществе бога.
+cue fdf5fd200953fcde044efcb70d7bf9a201ebfb3007b9ffee050500770e40f983 40138 0 40138	Расскажи о Николь. Она хоть иногда\nрасслабляется?
+cue fdfd05200c2bfa2b08c2fd0c0e65f8f40397039d0c77fab80a1afd540ee9f8d9 10424 0 10424	У-ху!
+cue fdfe028a0a13fa740221fb650c97fa49fe71fc200c49f99303ed005b0deaf9b3 32400 0 32400	Остался один парашют!
+cue fe0902f20a07fa940450002e0d2ff9d5010802430c2df9c10703002a0dc9f9e4 23331 0 23331	Сбить его со столба!
+cue fe1100490969fa0a03fbfc0b0d45f919020600730b11fa9806e6fb250d7ef9bc 9453 0 9453	Пригнись!
+cue fe34fecc059cff9e03aefcf20993fd910124ff4308eefd220714faee0c22fb8f 8990 0 8990	Лич!
+cue fe35fe570995fa8d037e00780cb8fa3c02f9fcac0badfa4f062a00850d16fa9c 39400 0 39400	Думаешь, этой штукой меня заденешь?
+cue fe3603e80747fbba01eb03dc0c78fa88009c00bf0919fd4a04f9025e0ca4fb1f 69795 0 69795	Тебя зовут Гарри Питфолл. Ты ведёшь раскопки\nи борешься со злом.
+cue fe37007b0869fc35035cff7c0dd0f93c0133fc88090ffe5c045501c80d83fa40 25339 0 25339	Археолог из Йеля?
+cue fe38feb7067cfd6c01d300f20af1fb6601e0fd21057e019f0334023008f4feae 44566 0 44566	Давай! Давай! Давай!
+cue fe42032a073cfaa5032801b60be2fb3a0108fde809d1fbd105bd01510de5f9d3 89536 0 89536	Опять неверно. Когда я тебя убью, твои люди\nпойдут за мной.
+cue fe4601560919faa2033bff170d1ef9fc00f101cd0885feb0055f001b0dbdfa0e 11622 0 11622	Жди меня здесь.
+cue fe55fd8c0943faa2043fff910d68f9480283fcb20babf9fe077efeeb0b48fc37 13368 0 13368	Да!
+cue fe5fffa20922fb7b03c3fc920caafa6a0182016d0971fd700591ff4a0d77fa50 17502 0 17502	А он не может.
+cue fe6302390c2af97b08e4fbed0d26fa260499fe200d8ef91609fcfcb00ee7f8c4 14009 0 14009	Ай!
+cue fe78023d0a51fb2802cc01500dfff90700af016d0b2afbcb04a801f80e6af945 19168 0 19168	А если я её найду?
+cue fe7a01580808fb10038801f50cbafa3a027dfef70ac0fae0063001070e21f996 284688 0 146657	Что? Что?! Ну и ладно! Бросай Николь, как\nбросил доктора Крейна! Тебе было плевать на
+cue fe7a01580808fb10038801f50cbafa3a027dfef70ac0fae0063001070e21f996 284688 146657 284688	Крейна, плевать на Николь и плевать на меня!\nЕдинственного твоего верного друга!
+cue fe82ff930860fc0702b5004e0d37f9a40224fc5e0854fef403f802660d91fa25 51145 0 51145	А тебе повезло, у тебя был учитель.
+cue fe9afa4a0ac6f9e806e9fd1a0d20fa120375fc7e0c98f9c006b300540ce9fad0 24138 0 24138	Ох, сил моих больше нет.
+cue fea600620958fc2303f900390db6f94d014702b4096afde304fb01fc0d86fa32 21486 0 21486	Ого!
+cue fea601b30b75f9e80690ff7c0d8cf9ef021601a40d48f9640990fdc90ef6f8db 21868 0 21868	Что ты там делаешь?
+cue feabfb2b04dbffa40129ff740b6ffa1b01fbfaaa068d002004ddfc700ce5fa86 11228 0 11228	Ура!
+cue feb0fcfc0855fb3d03d0fe810c58f96602e1fb81097efc8d0582ffdf0bfefb06 12088 0 12088	Да!
+cue feb6ff9b0892fb49027a04030cb3fa3f03befdc70a0efc07064c01130d02fabc 32458 0 32458	Ты вернулся. Теперь убью.
+cue febd00cb046f00fc049afb880a00fc810292ff3c05dc01580803fb7a0b4cfc5f 38791 0 38791	Спасибо.
+cue fec400a50a0dfa730595fd310e23f90c01cf00ea0c4afa3f06a3006c0cf9faca 37162 0 37162	Не захочешь ты слушать про мою семью.
+cue fec500450b23fa35086dfc800da1f99a04c700760d4bf9410847fefa0df5f9d2 25941 0 25941	Ладно, как хочешь.
+cue fede02f10966fa2c05d4fd520b31fb9603be031b0bfbf9f007c6fe800c27fb8b 8228 0 8228	Есть!
+cue feea038f09f6fac004b1ff1a0db2f96a01f604880bd4fa440759ffcb0e4af958 15765 0 15765	Где Николь?
+cue feeefef00713fa9a02fcfe830827fdd60104017e0965fac604b300650b17fbe7 10222 0 10222	Да!
+cue ff0101e409fefbfa037501170e3bf922012003bd0b5ffc05040103430e09f9cf 15535 0 15535	Чего ты ждёшь?
+cue ff0a00b4098efc33042d01090d9cf95d021d001e0aa8fc8a06c5004a0d4bfa61 41108 0 41108	О нет!
+cue ff0a02b70904fb7e041302e00dcaf99f032002400abafc060683010c0e43f990 9030 0 9030	Николь.
+cue ff1401af076efac8043301650d31f97501d700f209c3fb7306bd00450bdffbae 20714 0 20714	Слезь с меня!
+cue ff1d011208e8fb69023103f60da0f99a0370fdaa0abcfc1b05a001c80dd7f9f6 61069 0 61069	Так это был ты? Тогда добро пожаловать в нашу\nдеревню!
+cue ff2201e90866fd110673fad20c81fa690417001b0820feed092efad50bf2fbcd 24629 0 24629	Чем я могу тебе помочь, Гарри?
+cue ff61012b0771fdfd00ec049e0bdafb6102adff1108d3fe70041702e00d2afaa2 11015 0 11015	Правда?
+cue ff70ffe00a66fb91037f019e0e52f936046cfc450b4efc1b061b012c0df5f9e2 44104 0 44104	М-м-м… Убить.
+cue ff7efcb908bdfc200251035c0db6f9a5047afbf20a88fcac053d02560e28f9bc 280870 0 280870	Эй, про кота не забудьте! М-м…
+cue ff9304a80b6af9b606cbfec00d7bf9ea030b035b0bd3fb0e0818ff490dd8f9f3 18228 0 18228	Что у нас тут?
+cue ff9400e6058b0034024f044d0aaffc7602c300f706e4007f03d803d80dbdf9fa 66457 0 66457	А?
+cue ff9604e40cbcf8ef096dfb2c0df4f915041802d20dbaf8bc0aecfbd40de7f9c3 55933 0 55933	Да побыстрее же!
+cue ffa2024c0a79fa98062eff180d89f9b4031503010bc7faa6067400e50f14f8a4 107435 0 107435	[Сквозь слёзы] Папа!
+cue ffa502790946fa62060aff3c0dcef906036a02450b7efa9e078bff870d75fa18 6015 0 6015	Ай!
+cue ffab02f30cbdf9450799fb7b0e9df85d03ed003a0ce3f9fe0a0ffb790e58f918 8860 0 8860	Боже!
+cue ffb4031b08d0fb7e049a020a0dfbf93f034b002d0a79fc7e06da00c90e16f9b7 68825 0 68825	Умеешь, будешь или она будет?
+cue ffb7fde00a7ffaf203f3ffc40d2cfa3203d0fb530babfb19063401290e1ef9ad 50601 0 50601	Смогу, помогу и возьмусь.
+cue ffbbfc7206ccff4704aefe800ac6fc0f037cfb8307aaffa808e6fb570bf3fbc8 9403 0 9403	Никки!
+cue ffbd03fc0a9bfa6306dafdd50cf6fa0a02a603c10c65f9b308b0fe930e52f964 22452 0 22452	Вот это было здорово!
+cue ffdafd280b75f9e40934fa5309fbfd54035bfd340bf2faab0835fd7c0d4dfa73 12797 0 12797	Сделаю.
+cue fffd00ba07f7fcdf02e003fe0dd4f94b03bf00b409e2fd21051002a50d62fa6d 66586 0 66586	Хм?
