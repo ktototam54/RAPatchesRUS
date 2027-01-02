@@ -2,7 +2,7 @@ RALOGIC 1
 id A3GJ
 core mGBA
 backend gba
-revision 2
+revision 3
 romcrc 191ad26a
 param script_cursor_iw 15428
 param state_iw 14264
