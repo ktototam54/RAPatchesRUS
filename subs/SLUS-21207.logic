@@ -2,7 +2,7 @@ RALOGIC 1
 id SLUS-21207
 core ParaLLEl PS2|LRPS2|PCSX2
 backend ps2
-revision 6
+revision 7
 profilecrc 9bfa08b2
 param dialog_context_above 12
 param dialog_context_below 150
@@ -153,3 +153,14 @@ param namefield_offset 4233264
 param namefield_max 12
 param namefield_encoding 1
 param authoritative_name_proof_percent 68
+param name_glyph_min_ink_percent 58
+param name_glyph_min_score 350
+param name_glyph_unique_margin 20
+param authoritative_name_glyph_min_score 600
+param scroll_live_fallback 1
+param scroll_min_glyphs 12
+param scroll_shift_trigger_score 700
+param scroll_shift_min_score 650
+param scroll_shift_min_gain 100
+param scroll_shift_unique_margin 50
+param scroll_shift_min_hits 64
